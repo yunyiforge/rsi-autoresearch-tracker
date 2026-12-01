@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-30T09:53:14Z",
-  "run_date": "2026-11-30",
+  "generated_at": "2026-12-01T17:25:04Z",
+  "run_date": "2026-12-01",
   "mode": "collect",
   "counts": {
-    "items_total": 1125,
-    "new_this_run": 17,
-    "new_today": 17,
+    "items_total": 1149,
+    "new_this_run": 24,
+    "new_today": 24,
     "by_source": {
-      "arxiv": 639,
-      "github": 448,
+      "arxiv": 660,
+      "github": 450,
       "hn": 21,
-      "rss": 17
+      "rss": 18
     },
     "by_type": {
-      "paper": 639,
-      "repo": 448,
+      "paper": 660,
+      "repo": 450,
       "discussion": 21,
-      "article": 17
+      "article": 18
     },
     "by_topic": {
-      "autoresearch": 675,
-      "rsi": 512
+      "autoresearch": 682,
+      "rsi": 529
     },
     "by_tag": {
-      "benchmark": 401,
-      "framework": 356,
-      "has-code": 133,
-      "multi-agent": 124,
-      "dataset": 106,
-      "code-agent": 104,
-      "idea-generation": 94,
-      "evolutionary-search": 87,
-      "safety": 73,
-      "science-domain": 55,
+      "benchmark": 413,
+      "framework": 365,
+      "has-code": 138,
+      "multi-agent": 127,
+      "dataset": 111,
+      "code-agent": 105,
+      "idea-generation": 95,
+      "evolutionary-search": 88,
+      "safety": 75,
+      "science-domain": 56,
       "ml-engineering": 33,
-      "survey": 27,
-      "self-training": 26,
+      "survey": 28,
+      "self-training": 27,
       "prompt-optimization": 19,
       "paper-replication": 5
     }
@@ -45,8 +45,8 @@
     "curated": 32,
     "candidates": 80,
     "by_category": {
-      "self-improvement": 44,
-      "autoresearch-system": 37,
+      "self-improvement": 43,
+      "autoresearch-system": 38,
       "agent-infra": 12,
       "deep-research": 5,
       "other": 5,
@@ -56,11 +56,11 @@
     }
   },
   "benchmarks": {
-    "total": 96,
+    "total": 97,
     "curated": 16,
-    "candidates": 80,
+    "candidates": 81,
     "by_focus": {
-      "general-agent": 23,
+      "general-agent": 24,
       "coding": 19,
       "scientific-discovery": 14,
       "research-ideation": 13,
@@ -70,40 +70,40 @@
       "paper-replication": 5
     }
   },
-  "benchmark_tasks": 130,
+  "benchmark_tasks": 134,
   "sources": {
     "arxiv": {
       "status": "ok",
       "fetched": 501,
       "errors": [],
-      "seconds": 56.2
+      "seconds": 65.5
     },
     "github": {
       "status": "ok",
       "fetched": 606,
       "errors": [],
-      "seconds": 61.8
+      "seconds": 67.7
     },
     "hn": {
       "status": "ok",
       "fetched": 47,
       "errors": [],
-      "seconds": 6.4
+      "seconds": 6.6
     },
     "rss": {
       "status": "ok",
-      "fetched": 223,
+      "fetched": 228,
       "errors": [],
-      "seconds": 2.7
+      "seconds": 3.1
     }
   },
   "pipeline": {
-    "collected": 1377,
-    "irrelevant_filtered": 338,
+    "collected": 1382,
+    "irrelevant_filtered": 343,
     "duplicates_removed": 0,
     "cross_links": 10,
     "enrich_errors": [],
-    "http_requests": 86
+    "http_requests": 85
   },
   "quality": {
     "invalid_dropped": 0,

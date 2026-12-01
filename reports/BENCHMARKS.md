@@ -1,6 +1,6 @@
 # RSI & AutoResearch Benchmark 数据集
 
-> 自动生成于 2026-11-30T09:53:14Z（UTC）。精选 16 个 + 自动发现候选 80 个；论文复现任务候选 130 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
+> 自动生成于 2026-12-01T17:25:04Z（UTC）。精选 16 个 + 自动发现候选 81 个；论文复现任务候选 134 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
 
 ## 精选 Benchmark
 
@@ -9,26 +9,27 @@
 | [METR Time Horizon](https://arxiv.org/abs/2503.14499) | ai-rnd | METR | 2025 |  | 50% 成功率对应的人类任务时长（time horizon） | [arXiv](https://arxiv.org/abs/2503.14499) |  |
 | [MLRC-Bench](https://arxiv.org/abs/2504.09702) | ai-rnd |  | 2025 |  | 相对基线与人类最佳方案的提升 | [arXiv](https://arxiv.org/abs/2504.09702) |  |
 | [RE-Bench](https://arxiv.org/abs/2411.15114) | ai-rnd | METR | 2024 | 7 个开放式 ML 研究工程环境 | 相对参考解的归一化得分，并与人类专家 8 小时成绩对比 | [arXiv](https://arxiv.org/abs/2411.15114) |  |
-| [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,267 |
+| [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,278 |
 | [HCAST](https://arxiv.org/abs/2503.17354) | general-agent | METR | 2025 | 189 个软件/ML/网络安全任务 | 按人类完成时长校准的成功率 | [arXiv](https://arxiv.org/abs/2503.17354) |  |
 | [MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | ml-engineering | Stanford | 2023 | 13 个 ML 实验任务 | 相对基线提升 ≥10% 的成功率 | [arXiv](https://arxiv.org/abs/2310.03302) | 361 |
-| [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,807 |
+| [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,808 |
 | [MLGym](https://github.com/facebookresearch/MLGym) | ml-engineering | Meta | 2025 | 13 个跨领域 AI 研究任务 | performance profile / AUP | [arXiv](https://arxiv.org/abs/2502.14499) | 625 |
 | [CORE-Bench](https://github.com/siegelz/core-bench) | paper-replication | Princeton | 2024 | 来自 90 篇论文的 270 个任务 | 准确率 | [arXiv](https://arxiv.org/abs/2409.11363) | 80 |
 | [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,347 |
 | [SUPER](https://github.com/allenai/super-benchmark) | paper-replication | AI2 | 2024 | 45 个专家问题 + 152 个子问题 + 604 个自动生成问题 | 任务成功率 | [arXiv](https://arxiv.org/abs/2409.07440) | 58 |
-| [BixBench](https://github.com/Future-House/BixBench) | scientific-discovery | FutureHouse | 2025 |  | 开放式答案准确率 | [arXiv](https://arxiv.org/abs/2503.00096) | 155 |
+| [BixBench](https://github.com/Future-House/BixBench) | scientific-discovery | FutureHouse | 2025 |  | 开放式答案准确率 | [arXiv](https://arxiv.org/abs/2503.00096) | 157 |
 | [DiscoveryWorld](https://github.com/allenai/discoveryworld) | scientific-discovery | AI2 | 2024 | 120 个虚拟科学发现任务 | 任务完成度 / 解释性知识得分 | [arXiv](https://arxiv.org/abs/2406.06769) | 231 |
 | [LAB-Bench](https://github.com/Future-House/LAB-Bench) | scientific-discovery | FutureHouse | 2024 | 2,400+ 道生物学研究实务题 | 准确率 / 精确率 | [arXiv](https://arxiv.org/abs/2407.10362) | 136 |
 | [SciCode](https://github.com/scicode-bench/SciCode) | scientific-discovery |  | 2024 | 80 个主问题 / 338 个子问题 | 通过率 | [arXiv](https://arxiv.org/abs/2407.13168) | 246 |
-| [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | scientific-discovery | OSU NLP | 2024 | 来自 44 篇论文的 102 个任务 | 成功率 / CodeBERTScore | [arXiv](https://arxiv.org/abs/2410.05080) | 188 |
+| [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | scientific-discovery | OSU NLP | 2024 | 来自 44 篇论文的 102 个任务 | 成功率 / CodeBERTScore | [arXiv](https://arxiv.org/abs/2410.05080) | 189 |
 
 ## 自动发现的 Benchmark 候选
 
-按方向统计：general-agent 22，coding 18，research-ideation 13，self-improvement 10，scientific-discovery 9，ai-rnd 4，ml-engineering 2，paper-replication 2
+按方向统计：general-agent 23，coding 18，research-ideation 13，self-improvement 10，scientific-discovery 9，ai-rnd 4，ml-engineering 2，paper-replication 2
 
 | 名称 | 方向 | 年份 | 论文 | 仓库 | 首次发现 |
 |---|---|---|---|---|---|
+| LaunderBench | general-agent | 2026 | [arXiv](https://arxiv.org/abs/2611.38579) | [Jiajun-Jiao/launderbench](https://github.com/Jiajun-Jiao/launderbench) | 2026-12-01 |
 | AutoAlphaBench | research-ideation | 2026 | [arXiv](https://arxiv.org/abs/2611.37610) |  | 2026-11-30 |
 | EvoLink-Bench | self-improvement | 2026 | [arXiv](https://arxiv.org/abs/2611.34400) |  | 2026-11-26 |
 | DRBench Pro | general-agent | 2026 | [arXiv](https://arxiv.org/abs/2611.34852) | [ZJU-REAL/DRBenchPro](https://github.com/ZJU-REAL/DRBenchPro) | 2026-11-26 |
@@ -112,11 +113,14 @@
 
 ## 论文复现任务候选（自动构建）
 
-共 130 个（难度提示：easy 4，hard 21，medium 105）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
+共 134 个（难度提示：easy 5，hard 20，medium 109）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
 
 | 任务 | 论文 | 官方代码 | 难度 |
 |---|---|---|---|
-| `replicate:2611.35981` | [Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981) | [embodied-manipulation/stage-robotics](https://github.com/embodied-manipulation/stage-robotics) | hard |
+| `replicate:2611.41691` | [Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support](https://arxiv.org/abs/2611.41691) | [Bfujah/umw-agent-benchmark](https://github.com/Bfujah/umw-agent-benchmark) | medium |
+| `replicate:2611.40962` | [InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://arxiv.org/abs/2611.40962) | [Einsia/InsightPro](https://github.com/Einsia/InsightPro) | easy |
+| `replicate:2611.38579` | [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents](https://arxiv.org/abs/2611.38579) | [Jiajun-Jiao/launderbench](https://github.com/Jiajun-Jiao/launderbench) | medium |
+| `replicate:2611.38363` | [VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research](https://arxiv.org/abs/2611.38363) | [shangliy/VeriLoop](https://github.com/shangliy/VeriLoop) | medium |
 | `replicate:2611.35455` | [FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents](https://arxiv.org/abs/2611.35455) | [larryinx/finder](https://github.com/larryinx/finder) | medium |
 | `replicate:2611.34852` | [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](https://arxiv.org/abs/2611.34852) | [ZJU-REAL/DRBenchPro](https://github.com/ZJU-REAL/DRBenchPro) | medium |
 | `replicate:2611.34398` | [When Skills Fail to Compose: Compatibility and Retention in Language Models](https://arxiv.org/abs/2611.34398) | [YanLin-Quinne/SkillCompatibility](https://github.com/YanLin-Quinne/SkillCompatibility) | medium |
@@ -124,6 +128,7 @@
 | `replicate:2611.31027` | [ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents](https://arxiv.org/abs/2611.31027) | [SalesforceAIResearch/computewise](https://github.com/SalesforceAIResearch/computewise) | hard |
 | `replicate:2611.30141` | [Reading the Tea Leaves, Again: Can Large Language Models Predict Language Model Training Runs?](https://arxiv.org/abs/2611.30141) | [colinzhaoust/read-tea-leaves](https://github.com/colinzhaoust/read-tea-leaves) | hard |
 | `replicate:2611.28239` | [FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling](https://arxiv.org/abs/2611.28239) | [pcj-sudo/FinEvo](https://github.com/pcj-sudo/FinEvo) | medium |
+| `replicate:2611.26553` | [Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)](https://arxiv.org/abs/2611.26553) | [jackson-cmd/rogue-ai-bench](https://github.com/jackson-cmd/rogue-ai-bench) | medium |
 | `replicate:2611.25214` | [Steering Automated Scientific Discovery via Audited Epistemic Exploration](https://arxiv.org/abs/2611.25214) | [tianyi-lab/EpiCompass](https://github.com/tianyi-lab/EpiCompass) | medium |
 | `replicate:2611.25165` | [Separating Interpretability and Reconstruction in Sparse Autoencoders](https://arxiv.org/abs/2611.25165) | [AtlasAnalyticsLab/DualSAE](https://github.com/AtlasAnalyticsLab/DualSAE) | medium |
 | `replicate:2611.25071` | [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) | [SJSU-CMPE259/AI-Stock-Research-and-Earnings-Assistant](https://github.com/SJSU-CMPE259/AI-Stock-Research-and-Earnings-Assistant) | medium |
@@ -142,7 +147,3 @@
 | `replicate:2611.11212` | [Deterministic Narrative Gravity: Bridging Theory of Mind and Historical Simulation through ABM-LLM Architectures](https://arxiv.org/abs/2611.11212) | [alixiacf/cognitive-abm](https://github.com/alixiacf/cognitive-abm) | medium |
 | `replicate:2611.10748` | [REINS: A Self-Evolving Agent Harness for Real-Time Trajectory Planning](https://arxiv.org/abs/2611.10748) | [ZhihongCui/REINS](https://github.com/ZhihongCui/REINS) | medium |
 | `replicate:2611.10719` | [No Second Run: Does RSI Stop at Frontier Pre-training?](https://arxiv.org/abs/2611.10719) | [GAIR-NLP/801-30B](https://github.com/GAIR-NLP/801-30B) | hard |
-| `replicate:2611.08922` | [Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data](https://arxiv.org/abs/2611.08922) | [StanfordMIMI/Glyph](https://github.com/StanfordMIMI/Glyph) | medium |
-| `replicate:2611.01918` | [AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics](https://arxiv.org/abs/2611.01918) | [Agentic-City-Research/Agentic-Mobility](https://github.com/Agentic-City-Research/Agentic-Mobility) | medium |
-| `replicate:2611.01840` | [Self-Evolving Agentic Workflows via Semantic Decomposition of Complex Tasks](https://arxiv.org/abs/2611.01840) | [Applied-Machine-Learning-Lab/NeurIPS2026_SeaFlow](https://github.com/Applied-Machine-Learning-Lab/NeurIPS2026_SeaFlow) | medium |
-| `replicate:2611.03721` | [Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch](https://arxiv.org/abs/2611.03721) | [tomzhu0225/simjecture](https://github.com/tomzhu0225/simjecture) | medium |
