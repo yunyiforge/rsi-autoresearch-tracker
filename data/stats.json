@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-01T17:25:04Z",
-  "run_date": "2026-12-01",
+  "generated_at": "2026-12-02T22:45:02Z",
+  "run_date": "2026-12-02",
   "mode": "collect",
   "counts": {
-    "items_total": 1149,
-    "new_this_run": 24,
-    "new_today": 24,
+    "items_total": 1157,
+    "new_this_run": 8,
+    "new_today": 8,
     "by_source": {
-      "arxiv": 660,
-      "github": 450,
+      "arxiv": 666,
+      "github": 452,
       "hn": 21,
       "rss": 18
     },
     "by_type": {
-      "paper": 660,
-      "repo": 450,
+      "paper": 666,
+      "repo": 452,
       "discussion": 21,
       "article": 18
     },
     "by_topic": {
-      "autoresearch": 682,
-      "rsi": 529
+      "autoresearch": 687,
+      "rsi": 533
     },
     "by_tag": {
-      "benchmark": 413,
-      "framework": 365,
-      "has-code": 138,
+      "benchmark": 415,
+      "framework": 368,
+      "has-code": 140,
       "multi-agent": 127,
       "dataset": 111,
-      "code-agent": 105,
+      "code-agent": 107,
       "idea-generation": 95,
-      "evolutionary-search": 88,
-      "safety": 75,
-      "science-domain": 56,
-      "ml-engineering": 33,
+      "evolutionary-search": 89,
+      "safety": 76,
+      "science-domain": 57,
+      "ml-engineering": 34,
       "survey": 28,
       "self-training": 27,
       "prompt-optimization": 19,
@@ -70,31 +70,31 @@
       "paper-replication": 5
     }
   },
-  "benchmark_tasks": 134,
+  "benchmark_tasks": 136,
   "sources": {
     "arxiv": {
       "status": "ok",
       "fetched": 501,
       "errors": [],
-      "seconds": 65.5
+      "seconds": 57.4
     },
     "github": {
       "status": "ok",
       "fetched": 606,
       "errors": [],
-      "seconds": 67.7
+      "seconds": 59.7
     },
     "hn": {
       "status": "ok",
-      "fetched": 47,
+      "fetched": 43,
       "errors": [],
-      "seconds": 6.6
+      "seconds": 6.5
     },
     "rss": {
       "status": "ok",
-      "fetched": 228,
+      "fetched": 232,
       "errors": [],
-      "seconds": 3.1
+      "seconds": 3.4
     }
   },
   "pipeline": {

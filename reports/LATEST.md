@@ -1,6 +1,6 @@
-# RSI & AutoResearch 每日追踪 · 2026-12-01
+# RSI & AutoResearch 每日追踪 · 2026-12-02
 
-> 自动生成于 2026-12-01T17:25:04Z（UTC）。累计 **1149** 条数据，今日新增 **24** 条；框架 112 个，benchmark 97 个，复现任务候选 134 个。
+> 自动生成于 2026-12-02T22:45:02Z（UTC）。累计 **1157** 条数据，今日新增 **8** 条；框架 112 个，benchmark 97 个，复现任务候选 136 个。
 
 ## 运行概况
 
@@ -8,63 +8,48 @@
 |---|---|---:|---|
 | arxiv | ok | 501 |  |
 | github | ok | 606 |  |
-| hn | ok | 47 |  |
-| rss | ok | 228 |  |
+| hn | ok | 43 |  |
+| rss | ok | 232 |  |
 
-## 🆕 新论文（21）
+## 🆕 新论文（6）
 
-- [InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://arxiv.org/abs/2611.40962) — Hanzuo Liu et al. · 2026-11-30 · 💻 code `AutoResearch` `#has-code` `#idea-generation` `#multi-agent`
-- [BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics](https://arxiv.org/abs/2611.41288) — Sophia Y. Liu et al. · 2026-11-30 `RSI` `#framework` `#multi-agent`
-- [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](https://arxiv.org/abs/2611.40408) — Yuyang Hu et al. · 2026-11-30 `RSI` `#self-training`
-- [RECAST: Training-Based Recursive Self-Improvement in VideoLLM](https://arxiv.org/abs/2611.40290) — Weijie Zhu et al. · 2026-11-30 `RSI` `#benchmark` `#dataset` `#framework`
-- [Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware](https://arxiv.org/abs/2611.39816) — Yida Yang et al. · 2026-11-29 `RSI` `#benchmark` `#framework`
-- [Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds](https://arxiv.org/abs/2611.39809) — Chang Dong et al. · 2026-11-29 `RSI` `#framework` `#survey`
-- [Recursively Self-Improving LLM Agents with Causality-Driven Exploration](https://arxiv.org/abs/2611.39123) — Langzhou He et al. · 2026-11-28 `RSI`
-- [How to Learn from Videos through Recursive Self-Improvement for Socially Proactive Intelligence?](https://arxiv.org/abs/2611.38691) — Xinyi Che et al. · 2026-11-28 `RSI` `#framework`
-- [TeachRSI$^2$: Learning Structured Visual Relations for Multimodal Agent Self-Improvement](https://arxiv.org/abs/2611.38690) — Ke He et al. · 2026-11-28 `RSI` `#benchmark`
-- [From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects](https://arxiv.org/abs/2611.38501) — Qiyu Zhang · 2026-11-28 `RSI` `#benchmark` `#evolutionary-search`
-- [Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom](https://arxiv.org/abs/2611.38107) — Shangqian Chen et al. · 2026-11-27 `RSI` `#benchmark` `#framework` `#safety` `#science-domain`
-- [VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research](https://arxiv.org/abs/2611.38363) — Shanglin Yang et al. · 2026-11-27 · 💻 code `AutoResearch` `#benchmark` `#has-code`
-- [AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://arxiv.org/abs/2611.40798) — Lian Fu et al. · 2026-11-30 `RSI` `#benchmark` `#framework`
-- [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents](https://arxiv.org/abs/2611.38579) — Jiajun Jiao et al. · 2026-11-28 · 💻 code `AutoResearch` `#benchmark` `#has-code`
-- [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](https://arxiv.org/abs/2611.41901) — Zisu Huang et al. · 2026-11-30 `RSI` `#benchmark` `#framework`
-- [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.41434) — Dongrui Liu et al. · 2026-11-30 `RSI` `#benchmark` `#dataset` `#framework` `#safety`
-- [How Far Can a Robot Agent Recursively Improve Its Own Harness?](https://arxiv.org/abs/2611.39595) — Zhanjiang Yang et al. · 2026-11-29 `RSI`
-- [RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory](https://arxiv.org/abs/2611.39306) — Zhikai Wang et al. · 2026-11-29 `RSI`
-- [RSI-Atlas: From Paper Chains to Verified Research Steps](https://arxiv.org/abs/2611.38294) — Jie Xiao et al. · 2026-11-27 `RSI` `#benchmark` `#dataset`
-- [Thompson-Sampled Curriculum for GRPO: Improving the Accuracy-Rollout Efficiency Frontier](https://arxiv.org/abs/2611.39369) — O. Ozan Koyluoglu · 2026-11-29 `AutoResearch` `#code-agent` `#dataset`
-- [Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support](https://arxiv.org/abs/2611.41691) — Olabode Ajenifujah et al. · 2026-11-30 · 💻 code `AutoResearch` `#benchmark` `#has-code`
+- [MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery](https://arxiv.org/abs/2612.00733) — Sizhe Tang et al. · 2026-12-01 `AutoResearch` `RSI` `#benchmark` `#framework` `#ml-engineering`
+- [Mixture of Policies: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026](https://arxiv.org/abs/2612.00939) — Wei Han et al. · 2026-12-01 `RSI` `#code-agent`
+- [ReBranch: Self-Evolving Agents through Retrospective Branching](https://arxiv.org/abs/2612.01870) — Jie Deng et al. · 2026-12-01 `RSI`
+- [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376) — Tarık Ege Bilsel et al. · 2026-12-01 · 💻 code `RSI` `#evolutionary-search` `#framework` `#has-code` `#safety`
+- [Think Again: Self-challenging Interventions for Autonomous ML Research](https://arxiv.org/abs/2612.01040) — Utshaho Gupta et al. · 2026-12-01 `AutoResearch`
+- [Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents](https://arxiv.org/abs/2612.00752) — Yun Wang · 2026-12-01 · 💻 code `AutoResearch` `#benchmark` `#code-agent` `#has-code`
 
 ## 🆕 新仓库（2）
 
 | 仓库 | ⭐ | 描述 | 标签 |
 |---|---:|---|---|
-| [polyuiislab-admin/infiAgent](https://github.com/polyuiislab-admin/infiAgent) | 1,189 | Build your own Cowork, AI Scientist and other SoTA Agents just by editing config files. Support anthropic skills. An infinite-horizon agent  | `AutoResearch` `#framework` |
-| [real2worlds2real/real2worlds2real](https://github.com/real2worlds2real/real2worlds2real) | 161 | Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation | `RSI` |
+| [papersgpt/papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) | 2,724 | AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. 30+ LLMs or fully local. M | `AutoResearch` `#framework` |
+| [tobi/dgx-station-autoresearch](https://github.com/tobi/dgx-station-autoresearch) | 157 | Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300 | `AutoResearch` |
 
-## 🆕 讨论与博客（1）
+## 🆕 讨论与博客（0）
 
-- **Hugging Face Blog** [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) `AutoResearch`
+_今日无新增_
 
 ## 🔥 Star 最多的相关仓库（累计）
 
 | 仓库 | ⭐ | 主题 |
 |---|---:|---|
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 100,882 | `AutoResearch` |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,178 | `AutoResearch` `#framework` `#science-domain` |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,102 | `RSI` |
-| [letta-ai/letta](https://github.com/letta-ai/letta) | 25,614 | `RSI` `#framework` |
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,974 | `RSI` |
-| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,199 | `AutoResearch` |
-| [dzhng/deep-research](https://github.com/dzhng/deep-research) | 19,955 | `AutoResearch` |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,064 | `AutoResearch` `#evolutionary-search` |
-| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,026 | `AutoResearch` `RSI` `#multi-agent` |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 14,960 | `AutoResearch` `#framework` |
-| [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) | 14,492 | `RSI` |
-| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 14,035 | `RSI` |
-| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 12,552 | `RSI` |
-| [aden-hive/hive](https://github.com/aden-hive/hive) | 11,196 | `RSI` `#framework` `#multi-agent` |
-| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) | 10,162 | `AutoResearch` `#code-agent` |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 100,954 | `AutoResearch` |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,329 | `AutoResearch` `#framework` `#science-domain` |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,149 | `RSI` |
+| [letta-ai/letta](https://github.com/letta-ai/letta) | 25,625 | `RSI` `#framework` |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,996 | `RSI` |
+| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,201 | `AutoResearch` |
+| [dzhng/deep-research](https://github.com/dzhng/deep-research) | 19,956 | `AutoResearch` |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,068 | `AutoResearch` `#evolutionary-search` |
+| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,040 | `AutoResearch` `RSI` `#multi-agent` |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 14,983 | `AutoResearch` `#framework` |
+| [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) | 14,504 | `RSI` |
+| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 14,041 | `RSI` |
+| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 12,563 | `RSI` |
+| [aden-hive/hive](https://github.com/aden-hive/hive) | 11,201 | `RSI` `#framework` `#multi-agent` |
+| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) | 10,164 | `AutoResearch` `#code-agent` |
 
 ---
 
