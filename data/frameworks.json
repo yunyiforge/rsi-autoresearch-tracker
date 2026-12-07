@@ -14,8 +14,8 @@
     "url": "https://github.com/karpathy/autoresearch",
     "arxiv_id": null,
     "year": 2026,
-    "stars": 101465,
-    "forks": 13888,
+    "stars": 101547,
+    "forks": 13895,
     "language": "Python",
     "license": null,
     "last_push": "2026-03-26T00:07:37Z",
@@ -25,7 +25,7 @@
       "github:karpathy/autoresearch"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:the-ai-scientist",
@@ -41,7 +41,7 @@
     "url": "https://github.com/SakanaAI/AI-Scientist",
     "arxiv_id": "2408.06292",
     "year": 2024,
-    "stars": 15082,
+    "stars": 15086,
     "forks": 2097,
     "language": "Jupyter Notebook",
     "license": "NOASSERTION",
@@ -52,7 +52,7 @@
       "github:sakanaai/ai-scientist"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:the-ai-scientist-v2",
@@ -68,8 +68,8 @@
     "url": "https://github.com/SakanaAI/AI-Scientist-v2",
     "arxiv_id": "2504.08066",
     "year": 2025,
-    "stars": 7591,
-    "forks": 1023,
+    "stars": 7596,
+    "forks": 1022,
     "language": "Python",
     "license": "NOASSERTION",
     "last_push": "2025-12-19T07:46:32Z",
@@ -79,7 +79,7 @@
       "github:sakanaai/ai-scientist-v2"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:agent-laboratory",
@@ -95,8 +95,8 @@
     "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
     "arxiv_id": "2501.04227",
     "year": 2025,
-    "stars": 5964,
-    "forks": 810,
+    "stars": 5962,
+    "forks": 809,
     "language": "Python",
     "license": "MIT",
     "last_push": "2025-08-20T21:46:43Z",
@@ -104,7 +104,7 @@
     "description": "文献综述→实验→报告撰写的多 agent 科研助手，支持人类在环",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:ai-researcher",
@@ -129,7 +129,7 @@
     "description": "端到端自动化科研框架，覆盖文献、想法、实现、实验与论文写作",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:rd-agent",
@@ -146,8 +146,8 @@
     "url": "https://github.com/microsoft/RD-Agent",
     "arxiv_id": null,
     "year": 2024,
-    "stars": 15644,
-    "forks": 2095,
+    "stars": 15651,
+    "forks": 2097,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-10-21T16:01:22Z",
@@ -155,7 +155,7 @@
     "description": "面向数据驱动研发（量化、Kaggle、模型研发）的自动 R&D agent 框架",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:data-to-paper",
@@ -171,7 +171,7 @@
     "url": "https://github.com/Technion-Kishony-lab/data-to-paper",
     "arxiv_id": null,
     "year": 2024,
-    "stars": 836,
+    "stars": 835,
     "forks": 95,
     "language": "Python",
     "license": "MIT",
@@ -180,7 +180,7 @@
     "description": "从数据出发、可追溯地自动完成假设→分析→论文写作的科研流程",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:paperqa2",
@@ -196,7 +196,7 @@
     "url": "https://github.com/Future-House/paper-qa",
     "arxiv_id": "2409.13740",
     "year": 2024,
-    "stars": 9740,
+    "stars": 9747,
     "forks": 969,
     "language": "Python",
     "license": "Apache-2.0",
@@ -205,7 +205,7 @@
     "description": "面向科学文献的高精度 RAG / 文献综述 agent",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:storm",
@@ -221,8 +221,8 @@
     "url": "https://github.com/stanford-oval/storm",
     "arxiv_id": "2402.14207",
     "year": 2024,
-    "stars": 32014,
-    "forks": 3028,
+    "stars": 32018,
+    "forks": 3029,
     "language": "Python",
     "license": "MIT",
     "last_push": "2025-09-30T18:07:21Z",
@@ -230,7 +230,7 @@
     "description": "多视角提问 + 检索，自动生成维基百科式长篇研究报告",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:gpt-researcher",
@@ -246,8 +246,8 @@
     "url": "https://github.com/assafelovic/gpt-researcher",
     "arxiv_id": null,
     "year": 2023,
-    "stars": 31080,
-    "forks": 4306,
+    "stars": 31086,
+    "forks": 4309,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-11-28T18:34:39Z",
@@ -255,7 +255,7 @@
     "description": "开源自主研究 agent，自动检索并生成带引用的研究报告",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:open-deep-research",
@@ -271,8 +271,8 @@
     "url": "https://github.com/langchain-ai/open_deep_research",
     "arxiv_id": null,
     "year": 2025,
-    "stars": 12679,
-    "forks": 1873,
+    "stars": 12677,
+    "forks": 1874,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-08-10T18:13:37Z",
@@ -280,7 +280,7 @@
     "description": "可配置的开源 deep research agent 参考实现",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:deep-research",
@@ -296,7 +296,7 @@
     "url": "https://github.com/dzhng/deep-research",
     "arxiv_id": null,
     "year": 2025,
-    "stars": 19967,
+    "stars": 19972,
     "forks": 2007,
     "language": "TypeScript",
     "license": "MIT",
@@ -307,7 +307,7 @@
       "github:dzhng/deep-research"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:aide",
@@ -324,7 +324,7 @@
     "url": "https://github.com/WecoAI/aideml",
     "arxiv_id": "2502.13138",
     "year": 2024,
-    "stars": 1649,
+    "stars": 1650,
     "forks": 241,
     "language": "Python",
     "license": "MIT",
@@ -336,7 +336,7 @@
       "arxiv:2502.13138"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:darwin-godel-machine",
@@ -364,7 +364,7 @@
       "arxiv:2505.22954"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:godel-agent",
@@ -389,7 +389,7 @@
     "description": "受 Gödel machine 启发、可递归修改自身逻辑的自指 agent 框架",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:self-improving-coding-agent-sica",
@@ -416,7 +416,7 @@
       "github:maximerobeyns/self_improving_coding_agent"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:adas-meta-agent-search",
@@ -443,7 +443,7 @@
       "arxiv:2408.08435"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:stop-self-taught-optimizer",
@@ -468,7 +468,7 @@
     "description": "递归改进“改进器”代码本身的自我优化脚手架",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:voyager",
@@ -493,7 +493,7 @@
     "description": "通过自动课程与技能库持续自我扩展能力的终身学习 agent",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:alphaevolve",
@@ -519,7 +519,7 @@
     "description": "Gemini 驱动的进化式编码 agent，用于算法与数学发现（未开源）",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:openevolve",
@@ -536,8 +536,8 @@
     "url": "https://github.com/codelion/openevolve",
     "arxiv_id": null,
     "year": 2025,
-    "stars": 7949,
-    "forks": 1252,
+    "stars": 7956,
+    "forks": 1253,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-05T02:10:47Z",
@@ -546,7 +546,7 @@
     "evidence": [],
     "repo_moved_to": "algorithmicsuperintelligence/openevolve",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:shinkaevolve",
@@ -563,16 +563,16 @@
     "url": "https://github.com/SakanaAI/ShinkaEvolve",
     "arxiv_id": null,
     "year": 2025,
-    "stars": 1576,
+    "stars": 1577,
     "forks": 303,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-11-30T19:38:00Z",
+    "last_push": "2026-12-07T05:06:56Z",
     "repo_status": "ok",
     "description": "样本高效的 LLM 程序进化框架，面向开放式科学发现",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:funsearch",
@@ -597,7 +597,7 @@
     "description": "LLM + 进化搜索在数学问题上发现新构造的方法",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:dspy",
@@ -613,16 +613,16 @@
     "url": "https://github.com/stanfordnlp/dspy",
     "arxiv_id": "2310.03714",
     "year": 2023,
-    "stars": 39387,
-    "forks": 3590,
+    "stars": 39404,
+    "forks": 3592,
     "language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-03T14:10:41Z",
+    "last_push": "2026-12-06T14:11:32Z",
     "repo_status": "ok",
     "description": "声明式 LM 程序与自动 prompt/权重优化框架",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:textgrad",
@@ -647,7 +647,7 @@
     "description": "用文本“梯度”反向传播优化复合 AI 系统",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:gepa",
@@ -663,7 +663,7 @@
     "url": "https://github.com/gepa-ai/gepa",
     "arxiv_id": "2507.19457",
     "year": 2025,
-    "stars": 7714,
+    "stars": 7720,
     "forks": 649,
     "language": "Jupyter Notebook",
     "license": "MIT",
@@ -672,7 +672,7 @@
     "description": "基于反思与 Pareto 进化的 prompt 优化器",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:gptswarm",
@@ -699,7 +699,7 @@
       "github:metauto-ai/gptswarm"
     ],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:openhands",
@@ -716,17 +716,17 @@
     "url": "https://github.com/All-Hands-AI/OpenHands",
     "arxiv_id": null,
     "year": 2024,
-    "stars": 94977,
-    "forks": 12755,
+    "stars": 95045,
+    "forks": 12770,
     "language": "TypeScript",
     "license": "MIT",
-    "last_push": "2026-12-06T08:23:27Z",
+    "last_push": "2026-12-07T09:53:55Z",
     "repo_status": "ok",
     "description": "开源软件工程 agent 平台，常作为自我改进编码循环的执行器",
     "evidence": [],
     "repo_moved_to": "OpenHands/OpenHands",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:swe-agent",
@@ -742,7 +742,7 @@
     "url": "https://github.com/SWE-agent/SWE-agent",
     "arxiv_id": null,
     "year": 2024,
-    "stars": 20927,
+    "stars": 20933,
     "forks": 2293,
     "language": "Python",
     "license": "MIT",
@@ -751,7 +751,7 @@
     "description": "面向真实仓库修复的编码 agent 与 agent-computer interface",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:metagpt",
@@ -767,8 +767,8 @@
     "url": "https://github.com/geekan/MetaGPT",
     "arxiv_id": null,
     "year": 2023,
-    "stars": 71578,
-    "forks": 9148,
+    "stars": 71579,
+    "forks": 9146,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-01-21T10:12:33Z",
@@ -777,7 +777,7 @@
     "evidence": [],
     "repo_moved_to": "FoundationAgents/MetaGPT",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:autogen",
@@ -793,8 +793,8 @@
     "url": "https://github.com/microsoft/autogen",
     "arxiv_id": null,
     "year": 2023,
-    "stars": 61967,
-    "forks": 9446,
+    "stars": 61971,
+    "forks": 9448,
     "language": "Python",
     "license": "CC-BY-4.0",
     "last_push": "2026-11-12T10:19:36Z",
@@ -802,7 +802,7 @@
     "description": "多 agent 对话与编排框架",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:smolagents",
@@ -818,8 +818,8 @@
     "url": "https://github.com/huggingface/smolagents",
     "arxiv_id": null,
     "year": 2024,
-    "stars": 30679,
-    "forks": 3290,
+    "stars": 30702,
+    "forks": 3302,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-06T08:04:20Z",
@@ -827,7 +827,7 @@
     "description": "轻量级 code-agent 框架，官方含 open deep research 示例",
     "evidence": [],
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:k-dense-ai-scientific-agent-skills",
@@ -847,14 +847,14 @@
     "evidence": [
       "github:k-dense-ai/scientific-agent-skills"
     ],
-    "stars": 59702,
-    "forks": 5209,
+    "stars": 59806,
+    "forks": 5215,
     "language": "Python",
     "license": "MIT",
-    "last_push": "2026-11-30T09:18:39Z",
+    "last_push": "2026-12-07T09:22:48Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:volcengine-openviking",
@@ -874,14 +874,14 @@
     "evidence": [
       "github:volcengine/openviking"
     ],
-    "stars": 43253,
-    "forks": 3635,
+    "stars": 43295,
+    "forks": 3636,
     "language": "Python",
     "license": "AGPL-3.0",
-    "last_push": "2026-12-06T08:36:07Z",
+    "last_push": "2026-12-07T09:52:50Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:letta-ai-letta",
@@ -901,14 +901,14 @@
     "evidence": [
       "github:letta-ai/letta"
     ],
-    "stars": 25662,
+    "stars": 25668,
     "forks": 2705,
     "language": null,
     "license": "Apache-2.0",
     "last_push": "2026-10-18T22:28:04Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:primeintellect-ai-prime-agent",
@@ -928,14 +928,14 @@
     "evidence": [
       "github:primeintellect-ai/prime-agent"
     ],
-    "stars": 23027,
-    "forks": 2540,
+    "stars": 23037,
+    "forks": 2541,
     "language": "Rust",
     "license": "NOASSERTION",
-    "last_push": "2026-12-05T17:57:56Z",
+    "last_push": "2026-12-07T08:08:01Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:alibaba-nlp-deepresearch",
@@ -955,14 +955,14 @@
     "evidence": [
       "github:alibaba-nlp/deepresearch"
     ],
-    "stars": 20211,
-    "forks": 1540,
+    "stars": 20209,
+    "forks": 1541,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-02-27T13:12:11Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:orchestra-research-ai-research-skills",
@@ -982,14 +982,14 @@
     "evidence": [
       "github:orchestra-research/ai-research-skills"
     ],
-    "stars": 15046,
+    "stars": 15069,
     "forks": 1036,
     "language": "TeX",
     "license": "MIT",
     "last_push": "2026-10-11T02:56:34Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:aiming-lab-autoresearchclaw",
@@ -1010,14 +1010,14 @@
     "evidence": [
       "github:aiming-lab/autoresearchclaw"
     ],
-    "stars": 15044,
+    "stars": 15048,
     "forks": 1733,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-08-19T03:35:13Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:lsdefine-genericagent",
@@ -1037,14 +1037,14 @@
     "evidence": [
       "github:lsdefine/genericagent"
     ],
-    "stars": 14513,
-    "forks": 1683,
+    "stars": 14526,
+    "forks": 1684,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-12-03T03:53:52Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:evermind-ai-everos",
@@ -1064,14 +1064,14 @@
     "evidence": [
       "github:evermind-ai/everos"
     ],
-    "stars": 14055,
-    "forks": 992,
+    "stars": 14061,
+    "forks": 996,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-04T10:37:06Z",
+    "last_push": "2026-12-07T06:50:04Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:memtensor-memos",
@@ -1091,14 +1091,14 @@
     "evidence": [
       "github:memtensor/memos"
     ],
-    "stars": 12582,
+    "stars": 12588,
     "forks": 1142,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "last_push": "2026-12-05T10:02:52Z",
+    "last_push": "2026-12-07T03:54:58Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:aden-hive-hive",
@@ -1118,14 +1118,14 @@
     "evidence": [
       "github:aden-hive/hive"
     ],
-    "stars": 11205,
+    "stars": 11208,
     "forks": 5628,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-04T01:20:09Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:companion-inc-feynman",
@@ -1145,14 +1145,14 @@
     "evidence": [
       "github:companion-inc/feynman"
     ],
-    "stars": 10171,
-    "forks": 1111,
+    "stars": 10178,
+    "forks": 1110,
     "language": "TypeScript",
     "license": "MIT",
-    "last_push": "2026-12-05T09:06:41Z",
+    "last_push": "2026-12-06T14:53:23Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:mervinpraison-praisonai",
@@ -1179,7 +1179,7 @@
     "last_push": "2026-11-04T07:25:34Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:evomap-evolver",
@@ -1199,14 +1199,14 @@
     "evidence": [
       "github:evomap/evolver"
     ],
-    "stars": 8757,
-    "forks": 847,
+    "stars": 8759,
+    "forks": 848,
     "language": "JavaScript",
     "license": "GPL-3.0",
     "last_push": "2026-12-04T12:54:54Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:alphaxiv-openresearch",
@@ -1226,14 +1226,14 @@
     "evidence": [
       "github:alphaxiv/openresearch"
     ],
-    "stars": 8662,
-    "forks": 623,
+    "stars": 8675,
+    "forks": 626,
     "language": "Rust",
     "license": "MIT",
-    "last_push": "2026-12-06T02:21:24Z",
+    "last_push": "2026-12-07T05:37:42Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:davebcn87-pi-autoresearch",
@@ -1253,14 +1253,14 @@
     "evidence": [
       "github:davebcn87/pi-autoresearch"
     ],
-    "stars": 8528,
+    "stars": 8534,
     "forks": 480,
     "language": "JavaScript",
     "license": "MIT",
     "last_push": "2026-12-04T11:04:56Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:dwzhu-pku-paperbanana",
@@ -1280,14 +1280,14 @@
     "evidence": [
       "github:dwzhu-pku/paperbanana"
     ],
-    "stars": 7729,
+    "stars": 7735,
     "forks": 589,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-11-12T03:01:54Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:human-agent-society-reef",
@@ -1307,14 +1307,14 @@
     "evidence": [
       "github:human-agent-society/reef"
     ],
-    "stars": 7559,
-    "forks": 732,
+    "stars": 7552,
+    "forks": 731,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-06T08:30:00Z",
+    "last_push": "2026-12-07T09:52:18Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:alchaincyf-darwin-skill",
@@ -1335,14 +1335,14 @@
     "evidence": [
       "github:alchaincyf/darwin-skill"
     ],
-    "stars": 7161,
-    "forks": 736,
+    "stars": 7206,
+    "forks": 737,
     "language": "HTML",
     "license": "MIT",
     "last_push": "2026-12-05T08:59:30Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:uditgoenka-autoresearch",
@@ -1362,14 +1362,14 @@
     "evidence": [
       "github:uditgoenka/autoresearch"
     ],
-    "stars": 6907,
-    "forks": 493,
+    "stars": 6916,
+    "forks": 494,
     "language": "Shell",
     "license": "MIT",
     "last_push": "2026-12-01T09:22:44Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:loopx-project-loopx",
@@ -1389,14 +1389,14 @@
     "evidence": [
       "github:loopx-project/loopx"
     ],
-    "stars": 6811,
-    "forks": 650,
+    "stars": 6821,
+    "forks": 649,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-06T08:51:16Z",
+    "last_push": "2026-12-07T09:47:44Z",
     "repo_status": "ok",
     "first_seen": "2026-11-15T07:53:18Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:wubing2023-paperspine",
@@ -1416,14 +1416,14 @@
     "evidence": [
       "github:wubing2023/paperspine"
     ],
-    "stars": 6505,
+    "stars": 6517,
     "forks": 260,
     "language": "Python",
     "license": "MIT",
-    "last_push": "2026-11-30T10:30:35Z",
+    "last_push": "2026-12-07T07:23:56Z",
     "repo_status": "ok",
     "first_seen": "2026-11-15T07:53:18Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:evermind-ai-raven",
@@ -1443,14 +1443,14 @@
     "evidence": [
       "github:evermind-ai/raven"
     ],
-    "stars": 6429,
-    "forks": 288,
+    "stars": 6440,
+    "forks": 289,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-05T17:06:05Z",
+    "last_push": "2026-12-07T09:23:22Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:galaxy-dawn-claude-scholar",
@@ -1470,14 +1470,14 @@
     "evidence": [
       "github:galaxy-dawn/claude-scholar"
     ],
-    "stars": 6156,
+    "stars": 6159,
     "forks": 481,
     "language": "Python",
     "license": "MIT",
-    "last_push": "2026-11-27T03:40:56Z",
+    "last_push": "2026-12-07T06:35:22Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:aiwaves-cn-agents",
@@ -1497,14 +1497,14 @@
     "evidence": [
       "github:aiwaves-cn/agents"
     ],
-    "stars": 5963,
+    "stars": 5962,
     "forks": 480,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2024-09-26T03:12:53Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:jordan-gibbs-hyperresearch",
@@ -1524,14 +1524,14 @@
     "evidence": [
       "github:jordan-gibbs/hyperresearch"
     ],
-    "stars": 5251,
-    "forks": 535,
+    "stars": 5288,
+    "forks": 536,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-12-03T18:56:13Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:evoscientist-evoscientist",
@@ -1552,14 +1552,14 @@
     "evidence": [
       "github:evoscientist/evoscientist"
     ],
-    "stars": 5158,
+    "stars": 5160,
     "forks": 390,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-06T02:00:25Z",
+    "last_push": "2026-12-07T09:52:09Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:ruc-datalab-deepanalyze",
@@ -1579,14 +1579,14 @@
     "evidence": [
       "github:ruc-datalab/deepanalyze"
     ],
-    "stars": 4866,
+    "stars": 4864,
     "forks": 757,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-11-02T13:47:42Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:asymptote-labs-agent-beacon",
@@ -1606,14 +1606,14 @@
     "evidence": [
       "github:asymptote-labs/agent-beacon"
     ],
-    "stars": 4034,
-    "forks": 358,
+    "stars": 4131,
+    "forks": 372,
     "language": "Go",
     "license": "MIT",
-    "last_push": "2026-12-06T06:13:18Z",
+    "last_push": "2026-12-07T07:40:01Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:letta-ai-letta-code",
@@ -1633,14 +1633,14 @@
     "evidence": [
       "github:letta-ai/letta-code"
     ],
-    "stars": 3970,
-    "forks": 491,
+    "stars": 3974,
+    "forks": 492,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "last_push": "2026-12-06T08:48:02Z",
+    "last_push": "2026-12-07T09:21:45Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:yilewang-llm-for-zotero",
@@ -1660,14 +1660,14 @@
     "evidence": [
       "github:yilewang/llm-for-zotero"
     ],
-    "stars": 3712,
+    "stars": 3719,
     "forks": 226,
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "last_push": "2026-12-05T22:26:53Z",
+    "last_push": "2026-12-07T05:57:24Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:anative-lab-evoagentx",
@@ -1687,14 +1687,14 @@
     "evidence": [
       "github:anative-lab/evoagentx"
     ],
-    "stars": 3452,
+    "stars": 3456,
     "forks": 332,
     "language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-10-31T01:50:36Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:prism-shadow-penguin-harness",
@@ -1714,14 +1714,14 @@
     "evidence": [
       "github:prism-shadow/penguin-harness"
     ],
-    "stars": 3402,
-    "forks": 372,
+    "stars": 3412,
+    "forks": 373,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "last_push": "2026-12-06T06:31:13Z",
+    "last_push": "2026-12-07T08:22:10Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:sentrux-sentrux",
@@ -1748,7 +1748,7 @@
     "last_push": "2026-03-19T02:23:12Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:leo-lilinxiao-codex-autoresearch",
@@ -1768,14 +1768,14 @@
     "evidence": [
       "github:leo-lilinxiao/codex-autoresearch"
     ],
-    "stars": 3332,
+    "stars": 3336,
     "forks": 131,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-11-18T19:14:45Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:neomjs-neo",
@@ -1795,14 +1795,14 @@
     "evidence": [
       "github:neomjs/neo"
     ],
-    "stars": 3310,
-    "forks": 349,
+    "stars": 3311,
+    "forks": 352,
     "language": "JavaScript",
     "license": "MIT",
-    "last_push": "2026-12-06T08:43:31Z",
+    "last_push": "2026-12-07T09:42:21Z",
     "repo_status": "ok",
     "first_seen": "2026-11-07T07:11:59Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:openags-paper-search-mcp",
@@ -1822,14 +1822,14 @@
     "evidence": [
       "github:openags/paper-search-mcp"
     ],
-    "stars": 3271,
-    "forks": 314,
+    "stars": 3274,
+    "forks": 315,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-10-02T06:16:38Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:evomap-autoresearch",
@@ -1849,14 +1849,14 @@
     "evidence": [
       "github:evomap/autoresearch"
     ],
-    "stars": 3121,
+    "stars": 3124,
     "forks": 282,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-09-16T08:13:08Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:opennswm-lab-faros",
@@ -1883,7 +1883,7 @@
     "last_push": "2026-10-21T12:30:47Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:phyagentos-phyagentos-core",
@@ -1904,13 +1904,13 @@
       "github:phyagentos/phyagentos-core"
     ],
     "stars": 3037,
-    "forks": 141,
+    "forks": 142,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-11-22T07:43:54Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:facebookresearch-hyperagents",
@@ -1930,14 +1930,14 @@
     "evidence": [
       "github:facebookresearch/hyperagents"
     ],
-    "stars": 2946,
+    "stars": 2948,
     "forks": 377,
     "language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-07-31T16:56:22Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:sahibzada-allahyar-formal-verification-rsi",
@@ -1957,14 +1957,14 @@
     "evidence": [
       "github:sahibzada-allahyar/formal-verification-rsi"
     ],
-    "stars": 2939,
+    "stars": 2941,
     "forks": 130,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-10-22T19:27:09Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:papersgpt-papersgpt-for-zotero",
@@ -1991,7 +1991,7 @@
     "last_push": "2026-12-03T06:45:32Z",
     "repo_status": "ok",
     "first_seen": "2026-12-02T22:45:02Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:yeqing17-2026-omniagent",
@@ -2018,7 +2018,7 @@
     "last_push": "2026-07-27T07:54:11Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:chrisworsey55-atlas-gic",
@@ -2039,14 +2039,14 @@
     "evidence": [
       "github:chrisworsey55/atlas-gic"
     ],
-    "stars": 2472,
+    "stars": 2471,
     "forks": 440,
     "language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-09-22T11:51:44Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:guy-hartstein-company-research-agent",
@@ -2070,10 +2070,10 @@
     "forks": 321,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-11-03T10:20:20Z",
+    "last_push": "2026-12-06T23:31:32Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:anotiawang-deepfolio",
@@ -2094,13 +2094,13 @@
       "github:anotiawang/deepfolio"
     ],
     "stars": 2233,
-    "forks": 313,
+    "forks": 314,
     "language": "TypeScript",
     "license": null,
     "last_push": "2026-12-04T06:13:37Z",
     "repo_status": "ok",
     "first_seen": "2026-12-04T02:00:16Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:anotiawang-deep-research-web-ui",
@@ -2127,7 +2127,7 @@
     "last_push": "2026-11-15T13:44:38Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:hyperspaceai-agi",
@@ -2154,7 +2154,7 @@
     "last_push": "2026-10-17T14:34:45Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:trevin-creator-autoresearch-mlx",
@@ -2181,7 +2181,7 @@
     "last_push": "2026-07-02T13:49:49Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:mims-harvard-tooluniverse",
@@ -2201,14 +2201,14 @@
     "evidence": [
       "github:mims-harvard/tooluniverse"
     ],
-    "stars": 1823,
+    "stars": 1822,
     "forks": 283,
     "language": "Python",
     "license": "Apache-2.0",
-    "last_push": "2026-12-06T08:42:13Z",
+    "last_push": "2026-12-07T09:14:42Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:os-copilot-os-copilot",
@@ -2235,7 +2235,7 @@
     "last_push": "2024-09-09T02:11:13Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:tokenrhythm-neohorse",
@@ -2255,14 +2255,14 @@
     "evidence": [
       "github:tokenrhythm/neohorse"
     ],
-    "stars": 1715,
+    "stars": 1716,
     "forks": 27,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-09-26T04:42:21Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:zhengkid-dream-rsi",
@@ -2282,14 +2282,14 @@
     "evidence": [
       "github:zhengkid/dream-rsi"
     ],
-    "stars": 1666,
+    "stars": 1667,
     "forks": 144,
     "language": null,
     "license": null,
     "last_push": "2026-10-23T18:30:23Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:rightnow-ai-autokernel",
@@ -2309,14 +2309,14 @@
     "evidence": [
       "github:rightnow-ai/autokernel"
     ],
-    "stars": 1652,
+    "stars": 1651,
     "forks": 173,
     "language": "Python",
     "license": "MIT",
-    "last_push": "2026-11-18T03:09:02Z",
-    "repo_status": "ok",
+    "last_push": "2026-12-07T06:24:18Z",
+    "repo_status": "archived",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:modelscope-agentevolver",
@@ -2343,7 +2343,7 @@
     "last_push": "2026-04-01T08:47:19Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:hexdocom-lemonai",
@@ -2370,7 +2370,7 @@
     "last_push": "2026-02-03T10:39:31Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:huytieu-cog-second-brain",
@@ -2390,14 +2390,14 @@
     "evidence": [
       "github:huytieu/cog-second-brain"
     ],
-    "stars": 1560,
-    "forks": 196,
+    "stars": 1563,
+    "forks": 197,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-12-03T12:53:47Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:dzhng-skills",
@@ -2424,7 +2424,7 @@
     "last_push": "2026-11-13T19:26:21Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:ghostwright-phantom",
@@ -2444,14 +2444,14 @@
     "evidence": [
       "github:ghostwright/phantom"
     ],
-    "stars": 1499,
+    "stars": 1500,
     "forks": 195,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "last_push": "2026-06-16T21:26:09Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:lilmgenius-paperthin",
@@ -2471,14 +2471,14 @@
     "evidence": [
       "github:lilmgenius/paperthin"
     ],
-    "stars": 1492,
+    "stars": 1493,
     "forks": 125,
     "language": "JavaScript",
     "license": "MIT",
-    "last_push": "2026-12-05T08:23:44Z",
+    "last_push": "2026-12-07T09:27:24Z",
     "repo_status": "ok",
     "first_seen": "2026-11-09T07:59:15Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:internscience-internagent",
@@ -2505,7 +2505,7 @@
     "last_push": "2026-07-29T07:46:45Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:internscience-sageagent",
@@ -2525,14 +2525,14 @@
     "evidence": [
       "github:internscience/sageagent"
     ],
-    "stars": 1474,
+    "stars": 1473,
     "forks": 139,
     "language": "Python",
     "license": "NOASSERTION",
     "last_push": "2026-07-29T07:46:45Z",
     "repo_status": "ok",
     "first_seen": "2026-12-05T09:06:45Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:ruc-datalab-evoontology",
@@ -2552,14 +2552,14 @@
     "evidence": [
       "github:ruc-datalab/evoontology"
     ],
-    "stars": 1388,
-    "forks": 126,
+    "stars": 1393,
+    "forks": 127,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-11-29T09:07:18Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:charlesq9-self-evolving-agents",
@@ -2580,13 +2580,13 @@
       "github:charlesq9/self-evolving-agents"
     ],
     "stars": 1360,
-    "forks": 110,
+    "forks": 111,
     "language": null,
     "license": "Apache-2.0",
     "last_push": "2025-10-15T08:17:14Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:openraiser-nanoresearch",
@@ -2606,14 +2606,14 @@
     "evidence": [
       "github:openraiser/nanoresearch"
     ],
-    "stars": 1342,
+    "stars": 1341,
     "forks": 93,
     "language": "Python",
     "license": "MIT",
     "last_push": "2026-10-09T06:06:51Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:greyhaven-ai-autocontext",
@@ -2634,14 +2634,14 @@
     "evidence": [
       "github:greyhaven-ai/autocontext"
     ],
-    "stars": 1334,
+    "stars": 1333,
     "forks": 112,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-12-02T00:41:31Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:aiming-lab-agent0",
@@ -2668,7 +2668,7 @@
     "last_push": "2026-07-10T07:54:20Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:mattprusak-autoresearch-genealogy",
@@ -2689,13 +2689,13 @@
       "github:mattprusak/autoresearch-genealogy"
     ],
     "stars": 1238,
-    "forks": 124,
+    "forks": 125,
     "language": "Ruby",
     "license": "MIT",
     "last_push": "2026-06-30T03:46:55Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:gen-verse-rsi-anything",
@@ -2715,14 +2715,14 @@
     "evidence": [
       "github:gen-verse/rsi-anything"
     ],
-    "stars": 1233,
+    "stars": 1234,
     "forks": 131,
     "language": "HTML",
     "license": "Apache-2.0",
     "last_push": "2026-10-13T10:00:45Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:zhangzhengeric-sage",
@@ -2746,10 +2746,10 @@
     "forks": 123,
     "language": "Python",
     "license": "MIT",
-    "last_push": "2026-12-05T21:15:20Z",
+    "last_push": "2026-12-07T02:16:08Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:openlair-dr-claw",
@@ -2769,14 +2769,14 @@
     "evidence": [
       "github:openlair/dr-claw"
     ],
-    "stars": 1209,
+    "stars": 1210,
     "forks": 144,
     "language": "JavaScript",
     "license": "NOASSERTION",
     "last_push": "2026-11-11T02:31:44Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:polyuiislab-admin-infiagent",
@@ -2803,7 +2803,7 @@
     "last_push": "2026-11-12T09:42:37Z",
     "repo_status": "ok",
     "first_seen": "2026-12-01T17:25:04Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:polyuiislab-org-infiagent",
@@ -2830,7 +2830,7 @@
     "last_push": "2026-12-06T08:30:56Z",
     "repo_status": "ok",
     "first_seen": "2026-12-06T08:53:03Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:polyuiislab-infiagent",
@@ -2857,7 +2857,7 @@
     "last_push": "2026-11-12T09:42:37Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:withkynam-vibecode-pro-max-kit",
@@ -2877,14 +2877,14 @@
     "evidence": [
       "github:withkynam/vibecode-pro-max-kit"
     ],
-    "stars": 1179,
+    "stars": 1184,
     "forks": 238,
     "language": "JavaScript",
     "license": "MIT",
     "last_push": "2026-06-21T08:31:44Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:human-agent-society-coral",
@@ -2905,14 +2905,14 @@
     "evidence": [
       "github:human-agent-society/coral"
     ],
-    "stars": 1168,
-    "forks": 149,
+    "stars": 1170,
+    "forks": 148,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-10-19T05:19:16Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:ruc-nlpir-arbor",
@@ -2939,7 +2939,7 @@
     "last_push": "2026-11-03T05:57:10Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:rashakil-ds-roadmap-docs",
@@ -2959,14 +2959,14 @@
     "evidence": [
       "github:rashakil-ds/roadmap-docs"
     ],
-    "stars": 1162,
-    "forks": 530,
+    "stars": 1163,
+    "forks": 529,
     "language": null,
     "license": null,
     "last_push": "2026-10-21T18:28:53Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   },
   {
     "id": "fw:xiangyue-zhang-auto-deep-researcher-24x7",
@@ -2986,13 +2986,13 @@
     "evidence": [
       "github:xiangyue-zhang/auto-deep-researcher-24x7"
     ],
-    "stars": 1150,
+    "stars": 1152,
     "forks": 97,
     "language": "Python",
     "license": "Apache-2.0",
     "last_push": "2026-06-03T03:18:50Z",
     "repo_status": "ok",
     "first_seen": "2026-11-03T08:54:37Z",
-    "last_seen": "2026-12-06T08:53:03Z"
+    "last_seen": "2026-12-07T09:51:36Z"
   }
 ]
