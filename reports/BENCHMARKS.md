@@ -1,6 +1,6 @@
 # RSI & AutoResearch Benchmark 数据集
 
-> 自动生成于 2026-12-07T09:51:36Z（UTC）。精选 16 个 + 自动发现候选 82 个；论文复现任务候选 144 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
+> 自动生成于 2026-12-08T11:53:12Z（UTC）。精选 16 个 + 自动发现候选 87 个；论文复现任务候选 147 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
 
 ## 精选 Benchmark
 
@@ -9,26 +9,31 @@
 | [METR Time Horizon](https://arxiv.org/abs/2503.14499) | ai-rnd | METR | 2025 |  | 50% 成功率对应的人类任务时长（time horizon） | [arXiv](https://arxiv.org/abs/2503.14499) |  |
 | [MLRC-Bench](https://arxiv.org/abs/2504.09702) | ai-rnd |  | 2025 |  | 相对基线与人类最佳方案的提升 | [arXiv](https://arxiv.org/abs/2504.09702) |  |
 | [RE-Bench](https://arxiv.org/abs/2411.15114) | ai-rnd | METR | 2024 | 7 个开放式 ML 研究工程环境 | 相对参考解的归一化得分，并与人类专家 8 小时成绩对比 | [arXiv](https://arxiv.org/abs/2411.15114) |  |
-| [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,304 |
+| [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,310 |
 | [HCAST](https://arxiv.org/abs/2503.17354) | general-agent | METR | 2025 | 189 个软件/ML/网络安全任务 | 按人类完成时长校准的成功率 | [arXiv](https://arxiv.org/abs/2503.17354) |  |
 | [MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | ml-engineering | Stanford | 2023 | 13 个 ML 实验任务 | 相对基线提升 ≥10% 的成功率 | [arXiv](https://arxiv.org/abs/2310.03302) | 361 |
-| [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,812 |
+| [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,813 |
 | [MLGym](https://github.com/facebookresearch/MLGym) | ml-engineering | Meta | 2025 | 13 个跨领域 AI 研究任务 | performance profile / AUP | [arXiv](https://arxiv.org/abs/2502.14499) | 625 |
 | [CORE-Bench](https://github.com/siegelz/core-bench) | paper-replication | Princeton | 2024 | 来自 90 篇论文的 270 个任务 | 准确率 | [arXiv](https://arxiv.org/abs/2409.11363) | 80 |
-| [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,353 |
+| [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,354 |
 | [SUPER](https://github.com/allenai/super-benchmark) | paper-replication | AI2 | 2024 | 45 个专家问题 + 152 个子问题 + 604 个自动生成问题 | 任务成功率 | [arXiv](https://arxiv.org/abs/2409.07440) | 58 |
 | [BixBench](https://github.com/Future-House/BixBench) | scientific-discovery | FutureHouse | 2025 |  | 开放式答案准确率 | [arXiv](https://arxiv.org/abs/2503.00096) | 159 |
 | [DiscoveryWorld](https://github.com/allenai/discoveryworld) | scientific-discovery | AI2 | 2024 | 120 个虚拟科学发现任务 | 任务完成度 / 解释性知识得分 | [arXiv](https://arxiv.org/abs/2406.06769) | 232 |
 | [LAB-Bench](https://github.com/Future-House/LAB-Bench) | scientific-discovery | FutureHouse | 2024 | 2,400+ 道生物学研究实务题 | 准确率 / 精确率 | [arXiv](https://arxiv.org/abs/2407.10362) | 136 |
-| [SciCode](https://github.com/scicode-bench/SciCode) | scientific-discovery |  | 2024 | 80 个主问题 / 338 个子问题 | 通过率 | [arXiv](https://arxiv.org/abs/2407.13168) | 247 |
-| [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | scientific-discovery | OSU NLP | 2024 | 来自 44 篇论文的 102 个任务 | 成功率 / CodeBERTScore | [arXiv](https://arxiv.org/abs/2410.05080) | 189 |
+| [SciCode](https://github.com/scicode-bench/SciCode) | scientific-discovery |  | 2024 | 80 个主问题 / 338 个子问题 | 通过率 | [arXiv](https://arxiv.org/abs/2407.13168) | 248 |
+| [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | scientific-discovery | OSU NLP | 2024 | 来自 44 篇论文的 102 个任务 | 成功率 / CodeBERTScore | [arXiv](https://arxiv.org/abs/2410.05080) | 190 |
 
 ## 自动发现的 Benchmark 候选
 
-按方向统计：general-agent 23，coding 19，research-ideation 13，self-improvement 10，scientific-discovery 9，ai-rnd 4，ml-engineering 2，paper-replication 2
+按方向统计：general-agent 24，coding 21，research-ideation 14，scientific-discovery 10，self-improvement 10，ai-rnd 4，ml-engineering 2，paper-replication 2
 
 | 名称 | 方向 | 年份 | 论文 | 仓库 | 首次发现 |
 |---|---|---|---|---|---|
+| RSI4S-Bench | scientific-discovery | 2026 | [arXiv](https://arxiv.org/abs/2612.10785) | [PKU-YuanGroup/RSI4S](https://github.com/PKU-YuanGroup/RSI4S) | 2026-12-08 |
+| HER-Bench | research-ideation | 2026 | [arXiv](https://arxiv.org/abs/2612.09903) | [kekekawaii2839/her-bench](https://github.com/kekekawaii2839/her-bench) | 2026-12-08 |
+| GameRecon | coding | 2026 | [arXiv](https://arxiv.org/abs/2612.08539) | [learnmorezhan/GameRecon](https://github.com/learnmorezhan/GameRecon) | 2026-12-08 |
+| Evaluating language agents on exact restatements of structural optimization ben… | general-agent | 2026 | [arXiv](https://arxiv.org/abs/2612.08264) |  | 2026-12-08 |
+| AutoResearch Arena | coding | 2026 | [arXiv](https://arxiv.org/abs/2612.10395) |  | 2026-12-08 |
 | DexUnison | coding | 2026 | [arXiv](https://arxiv.org/abs/2612.03165) |  | 2026-12-04 |
 | LaunderBench | general-agent | 2026 | [arXiv](https://arxiv.org/abs/2611.38579) | [Jiajun-Jiao/launderbench](https://github.com/Jiajun-Jiao/launderbench) | 2026-12-01 |
 | AutoAlphaBench | research-ideation | 2026 | [arXiv](https://arxiv.org/abs/2611.37610) |  | 2026-11-30 |
@@ -114,10 +119,13 @@
 
 ## 论文复现任务候选（自动构建）
 
-共 144 个（难度提示：easy 6，hard 20，medium 118）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
+共 147 个（难度提示：easy 6，hard 20，medium 121）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
 
 | 任务 | 论文 | 官方代码 | 难度 |
 |---|---|---|---|
+| `replicate:2612.10785` | [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](https://arxiv.org/abs/2612.10785) | [PKU-YuanGroup/RSI4S](https://github.com/PKU-YuanGroup/RSI4S) | medium |
+| `replicate:2612.09903` | [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](https://arxiv.org/abs/2612.09903) | [kekekawaii2839/her-bench](https://github.com/kekekawaii2839/her-bench) | medium |
+| `replicate:2612.08539` | [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](https://arxiv.org/abs/2612.08539) | [learnmorezhan/GameRecon](https://github.com/learnmorezhan/GameRecon) | medium |
 | `replicate:2612.07676` | [Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](https://arxiv.org/abs/2612.07676) | [TheKingOfFPS/MinRSI](https://github.com/TheKingOfFPS/MinRSI) | medium |
 | `replicate:2612.07616` | [HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier](https://arxiv.org/abs/2612.07616) | [Tencent-Hunyuan/Hyra-results](https://github.com/Tencent-Hunyuan/Hyra-results) | medium |
 | `replicate:2612.06715` | [Discovery Net: Aligning Incentives for Open, Cumulative AI Research](https://arxiv.org/abs/2612.06715) | [njallskarp/discovery_net](https://github.com/njallskarp/discovery_net) | medium |
@@ -145,6 +153,3 @@
 | `replicate:2611.24077` | [AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077) | [starsholic/AeroRSI](https://github.com/starsholic/AeroRSI) | medium |
 | `replicate:2611.23702` | [KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch](https://arxiv.org/abs/2611.23702) | [hackerchenzhuo/knowme-research-ai](https://github.com/hackerchenzhuo/knowme-research-ai) | medium |
 | `replicate:2611.23386` | [Chorus: Shared N-gram Embeddings with Layer-wise Adaptation](https://arxiv.org/abs/2611.23386) | [dualverse-ai/chorus](https://github.com/dualverse-ai/chorus) | medium |
-| `replicate:2611.22661` | [The Between-Round Decision in Autonomous Research: An LLM Controller That Reads the Whole Trajectory](https://arxiv.org/abs/2611.22661) | [learninginvision/BRED](https://github.com/learninginvision/BRED) | medium |
-| `replicate:2611.22432` | [Think Once, Act Fast: Cost-Effective Recursive Self-Improvement for Decision Model Harness](https://arxiv.org/abs/2611.22432) | [usail-hkust/JevRSI](https://github.com/usail-hkust/JevRSI) | medium |
-| `replicate:2611.21541` | [SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents](https://arxiv.org/abs/2611.21541) | [Btwestyo/sciresearch-eval](https://github.com/Btwestyo/sciresearch-eval) | medium |
