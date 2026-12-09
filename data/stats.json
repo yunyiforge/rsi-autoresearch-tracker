@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-08T11:53:12Z",
-  "run_date": "2026-12-08",
+  "generated_at": "2026-12-09T12:47:47Z",
+  "run_date": "2026-12-09",
   "mode": "collect",
   "counts": {
-    "items_total": 1223,
-    "new_this_run": 27,
-    "new_today": 27,
+    "items_total": 1235,
+    "new_this_run": 12,
+    "new_today": 12,
     "by_source": {
-      "arxiv": 722,
-      "github": 461,
-      "hn": 21,
+      "arxiv": 732,
+      "github": 462,
+      "hn": 22,
       "rss": 19
     },
     "by_type": {
-      "paper": 722,
-      "repo": 461,
-      "discussion": 21,
+      "paper": 732,
+      "repo": 462,
+      "discussion": 22,
       "article": 19
     },
     "by_topic": {
-      "autoresearch": 720,
-      "rsi": 568
+      "autoresearch": 723,
+      "rsi": 577
     },
     "by_tag": {
-      "benchmark": 449,
-      "framework": 389,
-      "has-code": 151,
-      "multi-agent": 139,
+      "benchmark": 454,
+      "framework": 393,
+      "has-code": 152,
+      "multi-agent": 140,
       "dataset": 123,
-      "code-agent": 119,
+      "code-agent": 121,
       "idea-generation": 100,
-      "evolutionary-search": 94,
-      "safety": 80,
-      "science-domain": 64,
+      "evolutionary-search": 96,
+      "safety": 82,
+      "science-domain": 63,
       "ml-engineering": 36,
       "self-training": 31,
       "survey": 30,
@@ -56,12 +56,12 @@
     }
   },
   "benchmarks": {
-    "total": 103,
+    "total": 105,
     "curated": 16,
-    "candidates": 87,
+    "candidates": 89,
     "by_focus": {
-      "general-agent": 25,
-      "coding": 22,
+      "general-agent": 26,
+      "coding": 23,
       "scientific-discovery": 15,
       "research-ideation": 14,
       "self-improvement": 10,
@@ -70,36 +70,36 @@
       "paper-replication": 5
     }
   },
-  "benchmark_tasks": 147,
+  "benchmark_tasks": 148,
   "sources": {
     "arxiv": {
       "status": "ok",
       "fetched": 502,
       "errors": [],
-      "seconds": 60.9
+      "seconds": 59.4
     },
     "github": {
       "status": "ok",
       "fetched": 606,
       "errors": [],
-      "seconds": 55.0
+      "seconds": 57.3
     },
     "hn": {
       "status": "ok",
-      "fetched": 46,
+      "fetched": 43,
       "errors": [],
-      "seconds": 6.7
+      "seconds": 6.4
     },
     "rss": {
       "status": "ok",
-      "fetched": 234,
+      "fetched": 235,
       "errors": [],
-      "seconds": 3.6
+      "seconds": 3.7
     }
   },
   "pipeline": {
-    "collected": 1388,
-    "irrelevant_filtered": 351,
+    "collected": 1386,
+    "irrelevant_filtered": 349,
     "duplicates_removed": 0,
     "cross_links": 11,
     "enrich_errors": [],
