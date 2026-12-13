@@ -1,15 +1,15 @@
-# RSI & AutoResearch 每日追踪 · 2026-12-12
+# RSI & AutoResearch 每日追踪 · 2026-12-13
 
-> 自动生成于 2026-12-12T15:37:05Z（UTC）。累计 **1260** 条数据，今日新增 **2** 条；框架 112 个，benchmark 106 个，复现任务候选 152 个。
+> 自动生成于 2026-12-13T14:27:55Z（UTC）。累计 **1261** 条数据，今日新增 **1** 条；框架 112 个，benchmark 106 个，复现任务候选 152 个。
 
 ## 运行概况
 
 | 数据源 | 状态 | 本次抓取 | 错误 |
 |---|---|---:|---|
 | arxiv | ok | 504 |  |
-| github | ok | 609 |  |
+| github | ok | 608 |  |
 | hn | ok | 46 |  |
-| rss | ok | 240 |  |
+| rss | ok | 231 |  |
 
 ## 🆕 新论文（0）
 
@@ -19,31 +19,31 @@ _今日无新增_
 
 | 仓库 | ⭐ | 描述 | 标签 |
 |---|---:|---|---|
-| [chuplung/unstoppable-grokbot](https://github.com/chuplung/unstoppable-grokbot) | 39 | Your GrokBots forget, repeat mistakes and lose work at the limit. This fixes it. One shared brain for all your Bots, plus everything ChatGPT | `RSI` |
+| [robot-agent-exploration/rax](https://github.com/robot-agent-exploration/rax) | 443 | RAX: open-source harness where coding agents act as robot-use agents (RUA) and self-improve through online exploration. | `RSI` `#code-agent` |
 
-## 🆕 讨论与博客（1）
+## 🆕 讨论与博客（0）
 
-- **HN** [Recursive Self-Improvement and the Pace of AI Progress [pdf]](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf) · ▲5 · [讨论](https://news.ycombinator.com/item?id=50850392) `RSI`
+_今日无新增_
 
 ## 🔥 Star 最多的相关仓库（累计）
 
 | 仓库 | ⭐ | 主题 |
 |---|---:|---|
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 102,084 | `AutoResearch` |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,345 | `AutoResearch` `#framework` `#science-domain` |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,584 | `RSI` |
-| [letta-ai/letta](https://github.com/letta-ai/letta) | 25,724 | `RSI` `#framework` |
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 23,102 | `RSI` |
-| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,213 | `AutoResearch` |
-| [dzhng/deep-research](https://github.com/dzhng/deep-research) | 19,990 | `AutoResearch` |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,192 | `AutoResearch` `#framework` |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,116 | `AutoResearch` `#evolutionary-search` |
-| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,069 | `AutoResearch` `RSI` `#multi-agent` |
-| [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) | 14,560 | `RSI` |
-| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 14,089 | `RSI` |
-| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 12,625 | `RSI` |
-| [aden-hive/hive](https://github.com/aden-hive/hive) | 11,218 | `RSI` `#framework` `#multi-agent` |
-| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) | 10,218 | `AutoResearch` `#code-agent` |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 102,151 | `AutoResearch` |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,440 | `AutoResearch` `#framework` `#science-domain` |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,608 | `RSI` |
+| [letta-ai/letta](https://github.com/letta-ai/letta) | 25,731 | `RSI` `#framework` |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 23,106 | `RSI` |
+| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,214 | `AutoResearch` |
+| [dzhng/deep-research](https://github.com/dzhng/deep-research) | 19,992 | `AutoResearch` |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,205 | `AutoResearch` `#framework` |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,118 | `AutoResearch` `#evolutionary-search` |
+| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,076 | `AutoResearch` `RSI` `#multi-agent` |
+| [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) | 14,563 | `RSI` |
+| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 14,093 | `RSI` |
+| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 12,627 | `RSI` |
+| [aden-hive/hive](https://github.com/aden-hive/hive) | 11,219 | `RSI` `#framework` `#multi-agent` |
+| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) | 10,224 | `AutoResearch` `#code-agent` |
 
 ---
 
