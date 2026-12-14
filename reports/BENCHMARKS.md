@@ -1,6 +1,6 @@
 # RSI & AutoResearch Benchmark 数据集
 
-> 自动生成于 2026-12-13T14:27:55Z（UTC）。精选 16 个 + 自动发现候选 90 个；论文复现任务候选 152 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
+> 自动生成于 2026-12-14T15:40:29Z（UTC）。精选 16 个 + 自动发现候选 91 个；论文复现任务候选 155 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
 
 ## 精选 Benchmark
 
@@ -12,23 +12,24 @@
 | [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,330 |
 | [HCAST](https://arxiv.org/abs/2503.17354) | general-agent | METR | 2025 | 189 个软件/ML/网络安全任务 | 按人类完成时长校准的成功率 | [arXiv](https://arxiv.org/abs/2503.17354) |  |
 | [MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | ml-engineering | Stanford | 2023 | 13 个 ML 实验任务 | 相对基线提升 ≥10% 的成功率 | [arXiv](https://arxiv.org/abs/2310.03302) | 361 |
-| [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,816 |
+| [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,817 |
 | [MLGym](https://github.com/facebookresearch/MLGym) | ml-engineering | Meta | 2025 | 13 个跨领域 AI 研究任务 | performance profile / AUP | [arXiv](https://arxiv.org/abs/2502.14499) | 624 |
 | [CORE-Bench](https://github.com/siegelz/core-bench) | paper-replication | Princeton | 2024 | 来自 90 篇论文的 270 个任务 | 准确率 | [arXiv](https://arxiv.org/abs/2409.11363) | 81 |
-| [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,355 |
+| [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,354 |
 | [SUPER](https://github.com/allenai/super-benchmark) | paper-replication | AI2 | 2024 | 45 个专家问题 + 152 个子问题 + 604 个自动生成问题 | 任务成功率 | [arXiv](https://arxiv.org/abs/2409.07440) | 58 |
-| [BixBench](https://github.com/Future-House/BixBench) | scientific-discovery | FutureHouse | 2025 |  | 开放式答案准确率 | [arXiv](https://arxiv.org/abs/2503.00096) | 159 |
+| [BixBench](https://github.com/Future-House/BixBench) | scientific-discovery | FutureHouse | 2025 |  | 开放式答案准确率 | [arXiv](https://arxiv.org/abs/2503.00096) | 160 |
 | [DiscoveryWorld](https://github.com/allenai/discoveryworld) | scientific-discovery | AI2 | 2024 | 120 个虚拟科学发现任务 | 任务完成度 / 解释性知识得分 | [arXiv](https://arxiv.org/abs/2406.06769) | 233 |
 | [LAB-Bench](https://github.com/Future-House/LAB-Bench) | scientific-discovery | FutureHouse | 2024 | 2,400+ 道生物学研究实务题 | 准确率 / 精确率 | [arXiv](https://arxiv.org/abs/2407.10362) | 137 |
 | [SciCode](https://github.com/scicode-bench/SciCode) | scientific-discovery |  | 2024 | 80 个主问题 / 338 个子问题 | 通过率 | [arXiv](https://arxiv.org/abs/2407.13168) | 250 |
-| [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | scientific-discovery | OSU NLP | 2024 | 来自 44 篇论文的 102 个任务 | 成功率 / CodeBERTScore | [arXiv](https://arxiv.org/abs/2410.05080) | 192 |
+| [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | scientific-discovery | OSU NLP | 2024 | 来自 44 篇论文的 102 个任务 | 成功率 / CodeBERTScore | [arXiv](https://arxiv.org/abs/2410.05080) | 193 |
 
 ## 自动发现的 Benchmark 候选
 
-按方向统计：general-agent 26，coding 22，research-ideation 14，scientific-discovery 10，self-improvement 10，ai-rnd 4，ml-engineering 2，paper-replication 2
+按方向统计：general-agent 26，coding 22，research-ideation 14，scientific-discovery 10，self-improvement 10，ai-rnd 5，ml-engineering 2，paper-replication 2
 
 | 名称 | 方向 | 年份 | 论文 | 仓库 | 首次发现 |
 |---|---|---|---|---|---|
+| OpenPhysics-Bench | ai-rnd | 2026 | [arXiv](https://arxiv.org/abs/2612.18501) |  | 2026-12-14 |
 | MI-MMSearch | general-agent | 2026 | [arXiv](https://arxiv.org/abs/2612.17347) |  | 2026-12-11 |
 | RSI-Exam 1.0 | coding | 2026 | [arXiv](https://arxiv.org/abs/2612.12838) |  | 2026-12-09 |
 | MLP-Bench | general-agent | 2026 | [arXiv](https://arxiv.org/abs/2612.11740) |  | 2026-12-09 |
@@ -122,10 +123,13 @@
 
 ## 论文复现任务候选（自动构建）
 
-共 152 个（难度提示：easy 8，hard 20，medium 124）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
+共 155 个（难度提示：easy 8，hard 21，medium 126）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
 
 | 任务 | 论文 | 官方代码 | 难度 |
 |---|---|---|---|
+| `replicate:2612.18769` | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | [hypervolve-ai/rsi-compass](https://github.com/hypervolve-ai/rsi-compass) | medium |
+| `replicate:2612.18215` | [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) | [redai-studio/RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) | hard |
+| `replicate:2612.17801` | [How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists](https://arxiv.org/abs/2612.17801) | [GeQinwen/Scientific-Landscape](https://github.com/GeQinwen/Scientific-Landscape) | medium |
 | `replicate:2612.17067` | [Consensus-Gated Lateral Prompting for Mathematical Discovery](https://arxiv.org/abs/2612.17067) | [mfischetti-arch/cg-lateral](https://github.com/mfischetti-arch/cg-lateral) | easy |
 | `replicate:2612.16674` | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](https://arxiv.org/abs/2612.16674) | [zampttt/rsi-recursion-audit](https://github.com/zampttt/rsi-recursion-audit) | easy |
 | `replicate:2612.15434` | [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](https://arxiv.org/abs/2612.15434) | [Max6617/agent-cost-pitfalls](https://github.com/Max6617/agent-cost-pitfalls) | medium |
@@ -153,6 +157,3 @@
 | `replicate:2611.31027` | [ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents](https://arxiv.org/abs/2611.31027) | [SalesforceAIResearch/computewise](https://github.com/SalesforceAIResearch/computewise) | hard |
 | `replicate:2611.30141` | [Reading the Tea Leaves, Again: Can Large Language Models Predict Language Model Training Runs?](https://arxiv.org/abs/2611.30141) | [colinzhaoust/read-tea-leaves](https://github.com/colinzhaoust/read-tea-leaves) | hard |
 | `replicate:2611.28239` | [FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling](https://arxiv.org/abs/2611.28239) | [pcj-sudo/FinEvo](https://github.com/pcj-sudo/FinEvo) | medium |
-| `replicate:2611.26553` | [Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)](https://arxiv.org/abs/2611.26553) | [jackson-cmd/rogue-ai-bench](https://github.com/jackson-cmd/rogue-ai-bench) | medium |
-| `replicate:2611.25214` | [Steering Automated Scientific Discovery via Audited Epistemic Exploration](https://arxiv.org/abs/2611.25214) | [tianyi-lab/EpiCompass](https://github.com/tianyi-lab/EpiCompass) | medium |
-| `replicate:2611.25165` | [Separating Interpretability and Reconstruction in Sparse Autoencoders](https://arxiv.org/abs/2611.25165) | [AtlasAnalyticsLab/DualSAE](https://github.com/AtlasAnalyticsLab/DualSAE) | medium |
