@@ -1,6 +1,6 @@
 # RSI & AutoResearch Benchmark 数据集
 
-> 自动生成于 2026-12-14T15:40:29Z（UTC）。精选 16 个 + 自动发现候选 91 个；论文复现任务候选 155 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
+> 自动生成于 2026-12-15T20:21:03Z（UTC）。精选 16 个 + 自动发现候选 91 个；论文复现任务候选 163 个。构建方法见 [docs/BENCHMARK_PIPELINE.md](../docs/BENCHMARK_PIPELINE.md)。
 
 ## 精选 Benchmark
 
@@ -9,13 +9,13 @@
 | [METR Time Horizon](https://arxiv.org/abs/2503.14499) | ai-rnd | METR | 2025 |  | 50% 成功率对应的人类任务时长（time horizon） | [arXiv](https://arxiv.org/abs/2503.14499) |  |
 | [MLRC-Bench](https://arxiv.org/abs/2504.09702) | ai-rnd |  | 2025 |  | 相对基线与人类最佳方案的提升 | [arXiv](https://arxiv.org/abs/2504.09702) |  |
 | [RE-Bench](https://arxiv.org/abs/2411.15114) | ai-rnd | METR | 2024 | 7 个开放式 ML 研究工程环境 | 相对参考解的归一化得分，并与人类专家 8 小时成绩对比 | [arXiv](https://arxiv.org/abs/2411.15114) |  |
-| [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,330 |
+| [SWE-bench](https://github.com/SWE-bench/SWE-bench) | coding | Princeton | 2023 | 2,294 个 GitHub issue（Verified 子集 500） | 解决率 (% Resolved) | [arXiv](https://arxiv.org/abs/2310.06770) | 6,339 |
 | [HCAST](https://arxiv.org/abs/2503.17354) | general-agent | METR | 2025 | 189 个软件/ML/网络安全任务 | 按人类完成时长校准的成功率 | [arXiv](https://arxiv.org/abs/2503.17354) |  |
 | [MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | ml-engineering | Stanford | 2023 | 13 个 ML 实验任务 | 相对基线提升 ≥10% 的成功率 | [arXiv](https://arxiv.org/abs/2310.03302) | 361 |
 | [MLE-bench](https://github.com/openai/mle-bench) | ml-engineering | OpenAI | 2024 | 75 个 Kaggle 竞赛 | 获得 Kaggle 奖牌的比例 | [arXiv](https://arxiv.org/abs/2410.07095) | 1,817 |
 | [MLGym](https://github.com/facebookresearch/MLGym) | ml-engineering | Meta | 2025 | 13 个跨领域 AI 研究任务 | performance profile / AUP | [arXiv](https://arxiv.org/abs/2502.14499) | 624 |
 | [CORE-Bench](https://github.com/siegelz/core-bench) | paper-replication | Princeton | 2024 | 来自 90 篇论文的 270 个任务 | 准确率 | [arXiv](https://arxiv.org/abs/2409.11363) | 81 |
-| [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,354 |
+| [PaperBench](https://github.com/openai/preparedness) | paper-replication | OpenAI | 2025 | 20 篇 ICML 2024 论文，约 8,316 个可打分子任务 | 基于层级 rubric 的复现得分（LLM judge 评分） | [arXiv](https://arxiv.org/abs/2504.01848) | 1,355 |
 | [SUPER](https://github.com/allenai/super-benchmark) | paper-replication | AI2 | 2024 | 45 个专家问题 + 152 个子问题 + 604 个自动生成问题 | 任务成功率 | [arXiv](https://arxiv.org/abs/2409.07440) | 58 |
 | [BixBench](https://github.com/Future-House/BixBench) | scientific-discovery | FutureHouse | 2025 |  | 开放式答案准确率 | [arXiv](https://arxiv.org/abs/2503.00096) | 160 |
 | [DiscoveryWorld](https://github.com/allenai/discoveryworld) | scientific-discovery | AI2 | 2024 | 120 个虚拟科学发现任务 | 任务完成度 / 解释性知识得分 | [arXiv](https://arxiv.org/abs/2406.06769) | 233 |
@@ -123,10 +123,17 @@
 
 ## 论文复现任务候选（自动构建）
 
-共 155 个（难度提示：easy 8，hard 21，medium 126）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
+共 163 个（难度提示：easy 8，hard 23，medium 132）。完整数据见 [`data/benchmark_tasks.jsonl`](../data/benchmark_tasks.jsonl)。
 
 | 任务 | 论文 | 官方代码 | 难度 |
 |---|---|---|---|
+| `replicate:2612.22689` | [Evaluating Recursive Self-Improvement for Agent Token Efficiency](https://arxiv.org/abs/2612.22689) | [junle-li/RSI-Efficiency](https://github.com/junle-li/RSI-Efficiency) | medium |
+| `replicate:2612.22657` | [Multi-Agent Differentiable Simulators](https://arxiv.org/abs/2612.22657) | [murzua7/mads-jax](https://github.com/murzua7/mads-jax), [murzua7/MADS-Replication](https://github.com/murzua7/MADS-Replication) | medium |
+| `replicate:2612.21970` | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970) | [facebookresearch/ArtRL](https://github.com/facebookresearch/ArtRL) | hard |
+| `replicate:2612.21771` | [RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](https://arxiv.org/abs/2612.21771) | [SAIL-Research-Lab/RSI-Drift](https://github.com/SAIL-Research-Lab/RSI-Drift) | medium |
+| `replicate:2612.21492` | [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492) | [SalmanAlfarisi5/uproot-aaai27](https://github.com/SalmanAlfarisi5/uproot-aaai27) | medium |
+| `replicate:2612.21080` | [Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](https://arxiv.org/abs/2612.21080) | [AIDAChip-Inc/Onus](https://github.com/AIDAChip-Inc/Onus) | medium |
+| `replicate:2612.20375` | [QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics](https://arxiv.org/abs/2612.20375) | [agentscope-ai/QwenPaw-Data](https://github.com/agentscope-ai/QwenPaw-Data) | medium |
 | `replicate:2612.18769` | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) | [hypervolve-ai/rsi-compass](https://github.com/hypervolve-ai/rsi-compass) | medium |
 | `replicate:2612.18215` | [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) | [redai-studio/RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) | hard |
 | `replicate:2612.17801` | [How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists](https://arxiv.org/abs/2612.17801) | [GeQinwen/Scientific-Landscape](https://github.com/GeQinwen/Scientific-Landscape) | medium |
@@ -134,6 +141,7 @@
 | `replicate:2612.16674` | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](https://arxiv.org/abs/2612.16674) | [zampttt/rsi-recursion-audit](https://github.com/zampttt/rsi-recursion-audit) | easy |
 | `replicate:2612.15434` | [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](https://arxiv.org/abs/2612.15434) | [Max6617/agent-cost-pitfalls](https://github.com/Max6617/agent-cost-pitfalls) | medium |
 | `replicate:2612.14007` | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](https://arxiv.org/abs/2612.14007) | [YinhanHe123/ICLR2027-Deconfounded-Memory-Mechanism](https://github.com/YinhanHe123/ICLR2027-Deconfounded-Memory-Mechanism) | medium |
+| `replicate:2612.19153` | [When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](https://arxiv.org/abs/2612.19153) | [liamchalcroft/halo](https://github.com/liamchalcroft/halo) | hard |
 | `replicate:2612.12383` | [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383) | [plusnli/Forth-and-Back](https://github.com/plusnli/Forth-and-Back) | medium |
 | `replicate:2612.10785` | [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](https://arxiv.org/abs/2612.10785) | [PKU-YuanGroup/RSI4S](https://github.com/PKU-YuanGroup/RSI4S) | medium |
 | `replicate:2612.09903` | [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](https://arxiv.org/abs/2612.09903) | [kekekawaii2839/her-bench](https://github.com/kekekawaii2839/her-bench) | medium |
@@ -149,11 +157,3 @@
 | `replicate:2611.40962` | [InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://arxiv.org/abs/2611.40962) | [Einsia/InsightPro](https://github.com/Einsia/InsightPro) | easy |
 | `replicate:2611.39595` | [Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | [Fibonaccirabbit/GroundedRSI](https://github.com/Fibonaccirabbit/GroundedRSI) | medium |
 | `replicate:2611.38579` | [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents](https://arxiv.org/abs/2611.38579) | [Jiajun-Jiao/launderbench](https://github.com/Jiajun-Jiao/launderbench) | medium |
-| `replicate:2611.38363` | [VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research](https://arxiv.org/abs/2611.38363) | [shangliy/VeriLoop](https://github.com/shangliy/VeriLoop) | medium |
-| `replicate:2611.35455` | [FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents](https://arxiv.org/abs/2611.35455) | [larryinx/finder](https://github.com/larryinx/finder) | medium |
-| `replicate:2611.34852` | [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](https://arxiv.org/abs/2611.34852) | [ZJU-REAL/DRBenchPro](https://github.com/ZJU-REAL/DRBenchPro) | medium |
-| `replicate:2611.34398` | [When Skills Fail to Compose: Compatibility and Retention in Language Models](https://arxiv.org/abs/2611.34398) | [YanLin-Quinne/SkillCompatibility](https://github.com/YanLin-Quinne/SkillCompatibility) | medium |
-| `replicate:2611.31466` | [AdProducer: Towards Agentic Advertising Video Generation](https://arxiv.org/abs/2611.31466) | [lky-ang/AdProducer](https://github.com/lky-ang/AdProducer) | hard |
-| `replicate:2611.31027` | [ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents](https://arxiv.org/abs/2611.31027) | [SalesforceAIResearch/computewise](https://github.com/SalesforceAIResearch/computewise) | hard |
-| `replicate:2611.30141` | [Reading the Tea Leaves, Again: Can Large Language Models Predict Language Model Training Runs?](https://arxiv.org/abs/2611.30141) | [colinzhaoust/read-tea-leaves](https://github.com/colinzhaoust/read-tea-leaves) | hard |
-| `replicate:2611.28239` | [FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling](https://arxiv.org/abs/2611.28239) | [pcj-sudo/FinEvo](https://github.com/pcj-sudo/FinEvo) | medium |
