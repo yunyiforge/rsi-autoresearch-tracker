@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-21T07:17:25Z",
-  "run_date": "2026-12-21",
+  "generated_at": "2026-12-22T07:34:32Z",
+  "run_date": "2026-12-22",
   "mode": "collect",
   "counts": {
-    "items_total": 1340,
-    "new_this_run": 10,
-    "new_today": 10,
+    "items_total": 1367,
+    "new_this_run": 27,
+    "new_today": 27,
     "by_source": {
-      "arxiv": 808,
-      "github": 484,
-      "hn": 28,
-      "rss": 20
+      "arxiv": 832,
+      "github": 485,
+      "hn": 29,
+      "rss": 21
     },
     "by_type": {
-      "paper": 808,
-      "repo": 484,
-      "discussion": 28,
-      "article": 20
+      "paper": 832,
+      "repo": 485,
+      "discussion": 29,
+      "article": 21
     },
     "by_topic": {
-      "autoresearch": 772,
-      "rsi": 640
+      "autoresearch": 783,
+      "rsi": 657
     },
     "by_tag": {
-      "benchmark": 502,
-      "framework": 424,
-      "has-code": 173,
-      "multi-agent": 154,
-      "code-agent": 134,
-      "dataset": 130,
-      "idea-generation": 105,
-      "evolutionary-search": 104,
-      "safety": 85,
-      "science-domain": 67,
+      "benchmark": 520,
+      "framework": 435,
+      "has-code": 178,
+      "multi-agent": 158,
+      "code-agent": 137,
+      "dataset": 133,
+      "evolutionary-search": 106,
+      "idea-generation": 106,
+      "safety": 86,
+      "science-domain": 70,
       "ml-engineering": 39,
-      "self-training": 35,
+      "self-training": 36,
       "survey": 32,
       "prompt-optimization": 20,
       "paper-replication": 5
@@ -56,50 +56,50 @@
     }
   },
   "benchmarks": {
-    "total": 111,
+    "total": 112,
     "curated": 16,
-    "candidates": 95,
+    "candidates": 96,
     "by_focus": {
       "general-agent": 28,
       "coding": 24,
       "scientific-discovery": 15,
       "research-ideation": 15,
-      "self-improvement": 11,
+      "self-improvement": 12,
       "ai-rnd": 8,
       "ml-engineering": 5,
       "paper-replication": 5
     }
   },
-  "benchmark_tasks": 169,
+  "benchmark_tasks": 174,
   "sources": {
     "arxiv": {
       "status": "ok",
       "fetched": 503,
       "errors": [],
-      "seconds": 57.2
+      "seconds": 56.0
     },
     "github": {
       "status": "ok",
       "fetched": 610,
       "errors": [],
-      "seconds": 51.6
+      "seconds": 55.2
     },
     "hn": {
       "status": "ok",
-      "fetched": 38,
+      "fetched": 42,
       "errors": [],
-      "seconds": 6.7
+      "seconds": 5.8
     },
     "rss": {
       "status": "ok",
-      "fetched": 240,
+      "fetched": 241,
       "errors": [],
-      "seconds": 3.3
+      "seconds": 3.4
     }
   },
   "pipeline": {
-    "collected": 1391,
-    "irrelevant_filtered": 356,
+    "collected": 1396,
+    "irrelevant_filtered": 359,
     "duplicates_removed": 0,
     "cross_links": 12,
     "enrich_errors": [],
