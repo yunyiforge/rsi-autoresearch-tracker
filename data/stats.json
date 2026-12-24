@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T07:17:00Z",
-  "run_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:27:19Z",
+  "run_date": "2026-12-24",
   "mode": "collect",
   "counts": {
-    "items_total": 1378,
-    "new_this_run": 11,
-    "new_today": 11,
+    "items_total": 1393,
+    "new_this_run": 15,
+    "new_today": 15,
     "by_source": {
-      "arxiv": 840,
-      "github": 487,
+      "arxiv": 854,
+      "github": 488,
       "hn": 30,
       "rss": 21
     },
     "by_type": {
-      "paper": 840,
-      "repo": 487,
+      "paper": 854,
+      "repo": 488,
       "discussion": 30,
       "article": 21
     },
     "by_topic": {
-      "autoresearch": 791,
-      "rsi": 660
+      "autoresearch": 798,
+      "rsi": 670
     },
     "by_tag": {
-      "benchmark": 525,
-      "framework": 436,
-      "has-code": 179,
-      "multi-agent": 158,
-      "code-agent": 138,
-      "dataset": 134,
-      "idea-generation": 107,
-      "evolutionary-search": 106,
-      "safety": 86,
+      "benchmark": 534,
+      "framework": 441,
+      "has-code": 180,
+      "multi-agent": 160,
+      "code-agent": 139,
+      "dataset": 136,
+      "evolutionary-search": 108,
+      "idea-generation": 108,
+      "safety": 87,
       "science-domain": 71,
       "ml-engineering": 39,
       "self-training": 36,
@@ -56,60 +56,58 @@
     }
   },
   "benchmarks": {
-    "total": 112,
+    "total": 114,
     "curated": 16,
-    "candidates": 96,
+    "candidates": 98,
     "by_focus": {
       "general-agent": 28,
       "coding": 24,
+      "research-ideation": 16,
       "scientific-discovery": 15,
-      "research-ideation": 15,
-      "self-improvement": 12,
+      "self-improvement": 13,
       "ai-rnd": 8,
       "ml-engineering": 5,
       "paper-replication": 5
     }
   },
-  "benchmark_tasks": 175,
+  "benchmark_tasks": 176,
   "sources": {
     "arxiv": {
-      "status": "partial",
-      "fetched": 453,
-      "errors": [
-        "recursive self-improvement: HTTP 429 for https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22%29+AND+%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.MA+OR+cat%3Acs.NE+OR+cat%3Acs.SE%29&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending"
-      ],
-      "seconds": 302.8
+      "status": "ok",
+      "fetched": 503,
+      "errors": [],
+      "seconds": 56.4
     },
     "github": {
       "status": "ok",
       "fetched": 611,
       "errors": [],
-      "seconds": 51.4
+      "seconds": 54.0
     },
     "hn": {
       "status": "ok",
-      "fetched": 47,
+      "fetched": 51,
       "errors": [],
-      "seconds": 7.3
+      "seconds": 6.5
     },
     "rss": {
       "status": "ok",
-      "fetched": 245,
+      "fetched": 246,
       "errors": [],
-      "seconds": 2.5
+      "seconds": 3.2
     }
   },
   "pipeline": {
-    "collected": 1356,
-    "irrelevant_filtered": 366,
-    "duplicates_removed": 1,
+    "collected": 1410,
+    "irrelevant_filtered": 371,
+    "duplicates_removed": 0,
     "cross_links": 12,
     "enrich_errors": [],
-    "http_requests": 92
+    "http_requests": 85
   },
   "quality": {
     "invalid_dropped": 0,
-    "duplicate_urls_within_source": 1,
+    "duplicate_urls_within_source": 0,
     "dropped_examples": [],
     "record_errors": 0,
     "passed": true
