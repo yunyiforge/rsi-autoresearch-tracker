@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T07:17:09Z",
-  "run_date": "2026-12-26",
+  "generated_at": "2026-12-27T07:16:49Z",
+  "run_date": "2026-12-27",
   "mode": "collect",
   "counts": {
     "items_total": 1407,
-    "new_this_run": 2,
-    "new_today": 2,
+    "new_this_run": 0,
+    "new_today": 0,
     "by_source": {
       "arxiv": 865,
       "github": 491,
@@ -76,30 +76,30 @@
       "status": "ok",
       "fetched": 503,
       "errors": [],
-      "seconds": 57.9
+      "seconds": 55.8
     },
     "github": {
       "status": "ok",
       "fetched": 611,
       "errors": [],
-      "seconds": 50.6
+      "seconds": 49.5
     },
     "hn": {
       "status": "ok",
-      "fetched": 47,
+      "fetched": 37,
       "errors": [],
-      "seconds": 7.4
+      "seconds": 7.7
     },
     "rss": {
       "status": "ok",
-      "fetched": 244,
+      "fetched": 242,
       "errors": [],
-      "seconds": 3.6
+      "seconds": 2.3
     }
   },
   "pipeline": {
-    "collected": 1404,
-    "irrelevant_filtered": 370,
+    "collected": 1392,
+    "irrelevant_filtered": 362,
     "duplicates_removed": 0,
     "cross_links": 12,
     "enrich_errors": [],
