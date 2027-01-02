@@ -1,32 +1,32 @@
 {
-  "generated_at": "2027-01-01T08:22:09Z",
-  "run_date": "2027-01-01",
+  "generated_at": "2027-01-02T07:45:30Z",
+  "run_date": "2027-01-02",
   "mode": "collect",
   "counts": {
-    "items_total": 1465,
-    "new_this_run": 12,
-    "new_today": 12,
+    "items_total": 1467,
+    "new_this_run": 2,
+    "new_today": 2,
     "by_source": {
       "arxiv": 911,
-      "github": 503,
+      "github": 504,
       "hn": 30,
-      "rss": 21
+      "rss": 22
     },
     "by_type": {
       "paper": 911,
-      "repo": 503,
+      "repo": 504,
       "discussion": 30,
-      "article": 21
+      "article": 22
     },
     "by_topic": {
       "autoresearch": 825,
-      "rsi": 716
+      "rsi": 718
     },
     "by_tag": {
-      "benchmark": 563,
-      "framework": 467,
+      "benchmark": 564,
+      "framework": 468,
       "has-code": 188,
-      "multi-agent": 164,
+      "multi-agent": 165,
       "code-agent": 143,
       "dataset": 141,
       "idea-generation": 112,
@@ -76,30 +76,30 @@
       "status": "ok",
       "fetched": 504,
       "errors": [],
-      "seconds": 55.9
+      "seconds": 56.9
     },
     "github": {
       "status": "ok",
       "fetched": 613,
       "errors": [],
-      "seconds": 48.6
+      "seconds": 55.3
     },
     "hn": {
       "status": "ok",
-      "fetched": 43,
+      "fetched": 39,
       "errors": [],
-      "seconds": 6.8
+      "seconds": 6.5
     },
     "rss": {
       "status": "ok",
-      "fetched": 240,
+      "fetched": 239,
       "errors": [],
-      "seconds": 2.7
+      "seconds": 3.2
     }
   },
   "pipeline": {
-    "collected": 1399,
-    "irrelevant_filtered": 366,
+    "collected": 1394,
+    "irrelevant_filtered": 360,
     "duplicates_removed": 0,
     "cross_links": 12,
     "enrich_errors": [],
